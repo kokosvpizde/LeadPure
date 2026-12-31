@@ -1,0 +1,1500 @@
+[
+  {
+    "input": "m.markou@t-online.de",
+    "is_reachable": "unknown",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mx02.t-online.de",
+        "mx03.t-online.de",
+        "mx01.t-online.de",
+        "mx00.t-online.de"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": false,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "m.markou@t-online.de",
+      "domain": "t-online.de",
+      "is_valid_syntax": true,
+      "username": "m.markou"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "554 IP=135.119.238.201 - None/bad reputation. Ask your postmaster for help or to contact tobr@rx.t-online.de for reset. (NOWL)",
+      "connect_error": "banner_554"
+    }
+  },
+  {
+    "input": "miles.sanel@gmx.de",
+    "is_reachable": "unknown",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mx01.emig.gmx.net",
+        "mx00.emig.gmx.net"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": false,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "miles.sanel@gmx.de",
+      "domain": "gmx.de",
+      "is_valid_syntax": true,
+      "username": "miles.sanel"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "554 For explanation visit https://postmaster.gmx.net/en/case?c=r0602&i=ip&v=135.119.238.201&r=1MqJdp-1y57Ov1By7-00i742",
+      "connect_error": "banner_554"
+    }
+  },
+  {
+    "input": "fiegl-marco@t-online.de",
+    "is_reachable": "unknown",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mx02.t-online.de",
+        "mx03.t-online.de",
+        "mx01.t-online.de",
+        "mx00.t-online.de"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": false,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "fiegl-marco@t-online.de",
+      "domain": "t-online.de",
+      "is_valid_syntax": true,
+      "username": "fiegl-marco"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "554 IP=135.119.238.201 - None/bad reputation. Ask your postmaster for help or to contact tobr@rx.t-online.de for reset. (NOWL)",
+      "connect_error": "banner_554"
+    }
+  },
+  {
+    "input": "girardet.wuensch@t-online.de",
+    "is_reachable": "unknown",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mx02.t-online.de",
+        "mx03.t-online.de",
+        "mx01.t-online.de",
+        "mx00.t-online.de"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": false,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "girardet.wuensch@t-online.de",
+      "domain": "t-online.de",
+      "is_valid_syntax": true,
+      "username": "girardet.wuensch"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "554 IP=135.119.238.201 - None/bad reputation. Ask your postmaster for help or to contact tobr@rx.t-online.de for reset. (NOWL)",
+      "connect_error": "banner_554"
+    }
+  },
+  {
+    "input": "jeanpierre88.29@gmx.de",
+    "is_reachable": "unknown",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mx01.emig.gmx.net",
+        "mx00.emig.gmx.net"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": false,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "jeanpierre88.29@gmx.de",
+      "domain": "gmx.de",
+      "is_valid_syntax": true,
+      "username": "jeanpierre88.29"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "554 For explanation visit https://postmaster.gmx.net/en/case?c=r0602&i=ip&v=135.119.238.201&r=1MBmE2-1xbXs21CSy-00HYNa",
+      "connect_error": "banner_554"
+    }
+  },
+  {
+    "input": "julia.mariano@t-online.de",
+    "is_reachable": "unknown",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mx02.t-online.de",
+        "mx03.t-online.de",
+        "mx01.t-online.de",
+        "mx00.t-online.de"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": false,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "julia.mariano@t-online.de",
+      "domain": "t-online.de",
+      "is_valid_syntax": true,
+      "username": "julia.mariano"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "554 IP=135.119.238.201 - None/bad reputation. Ask your postmaster for help or to contact tobr@rx.t-online.de for reset. (NOWL)",
+      "connect_error": "banner_554"
+    }
+  },
+  {
+    "input": "robin.preusche@t-online.de",
+    "is_reachable": "unknown",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mx02.t-online.de",
+        "mx03.t-online.de",
+        "mx01.t-online.de",
+        "mx00.t-online.de"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": false,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "robin.preusche@t-online.de",
+      "domain": "t-online.de",
+      "is_valid_syntax": true,
+      "username": "robin.preusche"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "554 IP=135.119.238.201 - None/bad reputation. Ask your postmaster for help or to contact tobr@rx.t-online.de for reset. (NOWL)",
+      "connect_error": "banner_554"
+    }
+  },
+  {
+    "input": "nadja_peters@t-online.de",
+    "is_reachable": "unknown",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mx02.t-online.de",
+        "mx03.t-online.de",
+        "mx01.t-online.de",
+        "mx00.t-online.de"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": false,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "nadja_peters@t-online.de",
+      "domain": "t-online.de",
+      "is_valid_syntax": true,
+      "username": "nadja_peters"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "554 IP=135.119.238.201 - None/bad reputation. Ask your postmaster for help or to contact tobr@rx.t-online.de for reset. (NOWL)",
+      "connect_error": "banner_554"
+    }
+  },
+  {
+    "input": "dalloz1961@gmx.de",
+    "is_reachable": "unknown",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mx01.emig.gmx.net",
+        "mx00.emig.gmx.net"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": false,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "dalloz1961@gmx.de",
+      "domain": "gmx.de",
+      "is_valid_syntax": true,
+      "username": "dalloz1961"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "554 For explanation visit https://postmaster.gmx.net/en/case?c=r0602&i=ip&v=135.119.238.201&r=1M4JNb-1xjYER23nd-005CfX",
+      "connect_error": "banner_554"
+    }
+  },
+  {
+    "input": "beach-claudia@t-online.de",
+    "is_reachable": "unknown",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mx02.t-online.de",
+        "mx03.t-online.de",
+        "mx01.t-online.de",
+        "mx00.t-online.de"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": false,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "beach-claudia@t-online.de",
+      "domain": "t-online.de",
+      "is_valid_syntax": true,
+      "username": "beach-claudia"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "554 IP=135.119.238.201 - None/bad reputation. Ask your postmaster for help or to contact tobr@rx.t-online.de for reset. (NOWL)",
+      "connect_error": "banner_554"
+    }
+  },
+  {
+    "input": "k.steittmann@t-online.de",
+    "is_reachable": "unknown",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mx02.t-online.de",
+        "mx03.t-online.de",
+        "mx01.t-online.de",
+        "mx00.t-online.de"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": false,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "k.steittmann@t-online.de",
+      "domain": "t-online.de",
+      "is_valid_syntax": true,
+      "username": "k.steittmann"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "554 IP=135.119.238.201 - None/bad reputation. Ask your postmaster for help or to contact tobr@rx.t-online.de for reset. (NOWL)",
+      "connect_error": "banner_554"
+    }
+  },
+  {
+    "input": "barcalona90@gmx.de",
+    "is_reachable": "unknown",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mx01.emig.gmx.net",
+        "mx00.emig.gmx.net"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": false,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "barcalona90@gmx.de",
+      "domain": "gmx.de",
+      "is_valid_syntax": true,
+      "username": "barcalona90"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "554 For explanation visit https://postmaster.gmx.net/en/case?c=r0602&i=ip&v=135.119.238.201&r=1M90DM-1xdEi023ba-001dST",
+      "connect_error": "banner_554"
+    }
+  },
+  {
+    "input": "sascha.schober@t-online.de",
+    "is_reachable": "unknown",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mx02.t-online.de",
+        "mx03.t-online.de",
+        "mx01.t-online.de",
+        "mx00.t-online.de"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": false,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "sascha.schober@t-online.de",
+      "domain": "t-online.de",
+      "is_valid_syntax": true,
+      "username": "sascha.schober"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "554 IP=135.119.238.201 - None/bad reputation. Ask your postmaster for help or to contact tobr@rx.t-online.de for reset. (NOWL)",
+      "connect_error": "banner_554"
+    }
+  },
+  {
+    "input": "ismail_kilic@gmx.de",
+    "is_reachable": "unknown",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mx01.emig.gmx.net",
+        "mx00.emig.gmx.net"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": false,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "ismail_kilic@gmx.de",
+      "domain": "gmx.de",
+      "is_valid_syntax": true,
+      "username": "ismail_kilic"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "554 For explanation visit https://postmaster.gmx.net/en/case?c=r0602&i=ip&v=135.119.238.201&r=1MFs21-1xWt2f2tUl-00Bshz",
+      "connect_error": "banner_554"
+    }
+  },
+  {
+    "input": "hecht.alexandra@t-online.de",
+    "is_reachable": "unknown",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mx02.t-online.de",
+        "mx03.t-online.de",
+        "mx01.t-online.de",
+        "mx00.t-online.de"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": false,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "hecht.alexandra@t-online.de",
+      "domain": "t-online.de",
+      "is_valid_syntax": true,
+      "username": "hecht.alexandra"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "554 IP=135.119.238.201 - None/bad reputation. Ask your postmaster for help or to contact tobr@rx.t-online.de for reset. (NOWL)",
+      "connect_error": "banner_554"
+    }
+  },
+  {
+    "input": "daro6661@wp.pl",
+    "is_reachable": "risky",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mx.wp.pl",
+        "mx5.wp.pl"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": true,
+      "is_deliverable": true,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "daro6661@wp.pl",
+      "domain": "wp.pl",
+      "is_valid_syntax": true,
+      "username": "daro6661"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "250 ok",
+      "rcpt_kind": "accepted",
+      "control_same_session": true,
+      "control_reply": "250 ok"
+    }
+  },
+  {
+    "input": "ilka.tietze@gmx.de",
+    "is_reachable": "unknown",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mx01.emig.gmx.net",
+        "mx00.emig.gmx.net"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": false,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "ilka.tietze@gmx.de",
+      "domain": "gmx.de",
+      "is_valid_syntax": true,
+      "username": "ilka.tietze"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "554 For explanation visit https://postmaster.gmx.net/en/case?c=r0602&i=ip&v=135.119.238.201&r=1N2VP3-1yS8SO0Lhn-017IWR",
+      "connect_error": "banner_554"
+    }
+  },
+  {
+    "input": "fischerpia@t-online.de",
+    "is_reachable": "unknown",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mx02.t-online.de",
+        "mx03.t-online.de",
+        "mx01.t-online.de",
+        "mx00.t-online.de"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": false,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "fischerpia@t-online.de",
+      "domain": "t-online.de",
+      "is_valid_syntax": true,
+      "username": "fischerpia"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "554 IP=135.119.238.201 - None/bad reputation. Ask your postmaster for help or to contact tobr@rx.t-online.de for reset. (NOWL)",
+      "connect_error": "banner_554"
+    }
+  },
+  {
+    "input": "f-holzhaeuser@t-online.de",
+    "is_reachable": "unknown",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mx02.t-online.de",
+        "mx03.t-online.de",
+        "mx01.t-online.de",
+        "mx00.t-online.de"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": false,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "f-holzhaeuser@t-online.de",
+      "domain": "t-online.de",
+      "is_valid_syntax": true,
+      "username": "f-holzhaeuser"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "554 IP=135.119.238.201 - None/bad reputation. Ask your postmaster for help or to contact tobr@rx.t-online.de for reset. (NOWL)",
+      "connect_error": "banner_554"
+    }
+  },
+  {
+    "input": "hallescheck@gmx.de",
+    "is_reachable": "unknown",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mx01.emig.gmx.net",
+        "mx00.emig.gmx.net"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": false,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "hallescheck@gmx.de",
+      "domain": "gmx.de",
+      "is_valid_syntax": true,
+      "username": "hallescheck"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "554 For explanation visit https://postmaster.gmx.net/en/case?c=r0602&i=ip&v=135.119.238.201&r=1MkFtj-1yCGGv00m9-00pF7u",
+      "connect_error": "banner_554"
+    }
+  },
+  {
+    "input": "d-sws@gmx.de",
+    "is_reachable": "unknown",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mx01.emig.gmx.net",
+        "mx00.emig.gmx.net"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": false,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "d-sws@gmx.de",
+      "domain": "gmx.de",
+      "is_valid_syntax": true,
+      "username": "d-sws"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "554 For explanation visit https://postmaster.gmx.net/en/case?c=r0602&i=ip&v=135.119.238.201&r=1MLifi-1y0o080p60-00NBZi",
+      "connect_error": "banner_554"
+    }
+  },
+  {
+    "input": "jens.soelter@t-online.de",
+    "is_reachable": "unknown",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mx02.t-online.de",
+        "mx03.t-online.de",
+        "mx01.t-online.de",
+        "mx00.t-online.de"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": false,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "jens.soelter@t-online.de",
+      "domain": "t-online.de",
+      "is_valid_syntax": true,
+      "username": "jens.soelter"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "554 IP=135.119.238.201 - None/bad reputation. Ask your postmaster for help or to contact tobr@rx.t-online.de for reset. (NOWL)",
+      "connect_error": "banner_554"
+    }
+  },
+  {
+    "input": "christian1.schulze@t-online.de",
+    "is_reachable": "unknown",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mx02.t-online.de",
+        "mx03.t-online.de",
+        "mx01.t-online.de",
+        "mx00.t-online.de"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": false,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "christian1.schulze@t-online.de",
+      "domain": "t-online.de",
+      "is_valid_syntax": true,
+      "username": "christian1.schulze"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "554 IP=135.119.238.201 - None/bad reputation. Ask your postmaster for help or to contact tobr@rx.t-online.de for reset. (NOWL)",
+      "connect_error": "banner_554"
+    }
+  },
+  {
+    "input": "naresh.verma@t-online.de",
+    "is_reachable": "unknown",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mx02.t-online.de",
+        "mx03.t-online.de",
+        "mx01.t-online.de",
+        "mx00.t-online.de"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": false,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "naresh.verma@t-online.de",
+      "domain": "t-online.de",
+      "is_valid_syntax": true,
+      "username": "naresh.verma"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "554 IP=135.119.238.201 - None/bad reputation. Ask your postmaster for help or to contact tobr@rx.t-online.de for reset. (NOWL)",
+      "connect_error": "banner_554"
+    }
+  },
+  {
+    "input": "mei1mail@web.de",
+    "is_reachable": "unknown",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mx-ha03.web.de",
+        "mx-ha02.web.de"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": false,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "mei1mail@web.de",
+      "domain": "web.de",
+      "is_valid_syntax": true,
+      "username": "mei1mail"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "554 For explanation visit https://postmaster.web.de/en/case?c=r0602&i=ip&v=135.119.238.201&r=1MSt08-1xsWX03iJy-00YYCF",
+      "connect_error": "banner_554"
+    }
+  },
+  {
+    "input": "kolodziej.kinga@wp.pl",
+    "is_reachable": "risky",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mx.wp.pl",
+        "mx5.wp.pl"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": true,
+      "is_deliverable": true,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "kolodziej.kinga@wp.pl",
+      "domain": "wp.pl",
+      "is_valid_syntax": true,
+      "username": "kolodziej.kinga"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "250 ok",
+      "rcpt_kind": "accepted",
+      "control_same_session": true,
+      "control_reply": "250 ok"
+    }
+  },
+  {
+    "input": "romana.heinemann@t-online.de",
+    "is_reachable": "unknown",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mx02.t-online.de",
+        "mx03.t-online.de",
+        "mx01.t-online.de",
+        "mx00.t-online.de"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": false,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "romana.heinemann@t-online.de",
+      "domain": "t-online.de",
+      "is_valid_syntax": true,
+      "username": "romana.heinemann"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "554 IP=135.119.238.201 - None/bad reputation. Ask your postmaster for help or to contact tobr@rx.t-online.de for reset. (NOWL)",
+      "connect_error": "banner_554"
+    }
+  },
+  {
+    "input": "luiseradisch@gmx.de",
+    "is_reachable": "unknown",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mx01.emig.gmx.net",
+        "mx00.emig.gmx.net"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": false,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "luiseradisch@gmx.de",
+      "domain": "gmx.de",
+      "is_valid_syntax": true,
+      "username": "luiseradisch"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "554 For explanation visit https://postmaster.gmx.net/en/case?c=r0602&i=ip&v=135.119.238.201&r=1N6a0i-1yNTd02b66-013BQT",
+      "connect_error": "banner_554"
+    }
+  },
+  {
+    "input": "hans.kopal@t-online.de",
+    "is_reachable": "unknown",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mx02.t-online.de",
+        "mx03.t-online.de",
+        "mx01.t-online.de",
+        "mx00.t-online.de"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": false,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "hans.kopal@t-online.de",
+      "domain": "t-online.de",
+      "is_valid_syntax": true,
+      "username": "hans.kopal"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "554 IP=135.119.238.201 - None/bad reputation. Ask your postmaster for help or to contact tobr@rx.t-online.de for reset. (NOWL)",
+      "connect_error": "banner_554"
+    }
+  },
+  {
+    "input": "olaf.kreckler@t-online.de",
+    "is_reachable": "unknown",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mx02.t-online.de",
+        "mx03.t-online.de",
+        "mx01.t-online.de",
+        "mx00.t-online.de"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": false,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "olaf.kreckler@t-online.de",
+      "domain": "t-online.de",
+      "is_valid_syntax": true,
+      "username": "olaf.kreckler"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "554 IP=135.119.238.201 - None/bad reputation. Ask your postmaster for help or to contact tobr@rx.t-online.de for reset. (NOWL)",
+      "connect_error": "banner_554"
+    }
+  },
+  {
+    "input": "frankprix@t-online.de",
+    "is_reachable": "unknown",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mx02.t-online.de",
+        "mx03.t-online.de",
+        "mx01.t-online.de",
+        "mx00.t-online.de"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": false,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "frankprix@t-online.de",
+      "domain": "t-online.de",
+      "is_valid_syntax": true,
+      "username": "frankprix"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "554 IP=135.119.238.201 - None/bad reputation. Ask your postmaster for help or to contact tobr@rx.t-online.de for reset. (NOWL)",
+      "connect_error": "banner_554"
+    }
+  },
+  {
+    "input": "hubert-pfeiffer@t-online.de",
+    "is_reachable": "unknown",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mx02.t-online.de",
+        "mx03.t-online.de",
+        "mx01.t-online.de",
+        "mx00.t-online.de"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": false,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "hubert-pfeiffer@t-online.de",
+      "domain": "t-online.de",
+      "is_valid_syntax": true,
+      "username": "hubert-pfeiffer"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "554 IP=135.119.238.201 - None/bad reputation. Ask your postmaster for help or to contact tobr@rx.t-online.de for reset. (NOWL)",
+      "connect_error": "banner_554"
+    }
+  },
+  {
+    "input": "frank.paulukat@t-online.de",
+    "is_reachable": "unknown",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mx02.t-online.de",
+        "mx03.t-online.de",
+        "mx01.t-online.de",
+        "mx00.t-online.de"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": false,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "frank.paulukat@t-online.de",
+      "domain": "t-online.de",
+      "is_valid_syntax": true,
+      "username": "frank.paulukat"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "554 IP=135.119.238.201 - None/bad reputation. Ask your postmaster for help or to contact tobr@rx.t-online.de for reset. (NOWL)",
+      "connect_error": "banner_554"
+    }
+  },
+  {
+    "input": "manal_haimami@gmx.de",
+    "is_reachable": "unknown",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mx01.emig.gmx.net",
+        "mx00.emig.gmx.net"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": false,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "manal_haimami@gmx.de",
+      "domain": "gmx.de",
+      "is_valid_syntax": true,
+      "username": "manal_haimami"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "554 For explanation visit https://postmaster.gmx.net/en/case?c=r0602&i=ip&v=135.119.238.201&r=1Mlejo-1y9E030cja-00oDkB",
+      "connect_error": "banner_554"
+    }
+  },
+  {
+    "input": "winkler_daneila@t-online.de",
+    "is_reachable": "unknown",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mx02.t-online.de",
+        "mx03.t-online.de",
+        "mx01.t-online.de",
+        "mx00.t-online.de"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": false,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "winkler_daneila@t-online.de",
+      "domain": "t-online.de",
+      "is_valid_syntax": true,
+      "username": "winkler_daneila"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "554 IP=135.119.238.201 - None/bad reputation. Ask your postmaster for help or to contact tobr@rx.t-online.de for reset. (NOWL)",
+      "connect_error": "banner_554"
+    }
+  },
+  {
+    "input": "jacqueline.friebel@t-online.de",
+    "is_reachable": "unknown",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mx02.t-online.de",
+        "mx03.t-online.de",
+        "mx01.t-online.de",
+        "mx00.t-online.de"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": false,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "jacqueline.friebel@t-online.de",
+      "domain": "t-online.de",
+      "is_valid_syntax": true,
+      "username": "jacqueline.friebel"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "554 IP=135.119.238.201 - None/bad reputation. Ask your postmaster for help or to contact tobr@rx.t-online.de for reset. (NOWL)",
+      "connect_error": "banner_554"
+    }
+  },
+  {
+    "input": "dodge-mara@t-online.de",
+    "is_reachable": "unknown",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mx02.t-online.de",
+        "mx03.t-online.de",
+        "mx01.t-online.de",
+        "mx00.t-online.de"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": false,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "dodge-mara@t-online.de",
+      "domain": "t-online.de",
+      "is_valid_syntax": true,
+      "username": "dodge-mara"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "554 IP=135.119.238.201 - None/bad reputation. Ask your postmaster for help or to contact tobr@rx.t-online.de for reset. (NOWL)",
+      "connect_error": "banner_554"
+    }
+  },
+  {
+    "input": "juergen.steinkirchner@t-online.de",
+    "is_reachable": "unknown",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mx02.t-online.de",
+        "mx03.t-online.de",
+        "mx01.t-online.de",
+        "mx00.t-online.de"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": false,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "juergen.steinkirchner@t-online.de",
+      "domain": "t-online.de",
+      "is_valid_syntax": true,
+      "username": "juergen.steinkirchner"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "554 IP=135.119.238.201 - None/bad reputation. Ask your postmaster for help or to contact tobr@rx.t-online.de for reset. (NOWL)",
+      "connect_error": "banner_554"
+    }
+  },
+  {
+    "input": "fabian.frangenberg@t-online.de",
+    "is_reachable": "unknown",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mx02.t-online.de",
+        "mx03.t-online.de",
+        "mx01.t-online.de",
+        "mx00.t-online.de"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": false,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "fabian.frangenberg@t-online.de",
+      "domain": "t-online.de",
+      "is_valid_syntax": true,
+      "username": "fabian.frangenberg"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "554 IP=135.119.238.201 - None/bad reputation. Ask your postmaster for help or to contact tobr@rx.t-online.de for reset. (NOWL)",
+      "connect_error": "banner_554"
+    }
+  },
+  {
+    "input": "bpeinert@t-online.de",
+    "is_reachable": "unknown",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mx02.t-online.de",
+        "mx03.t-online.de",
+        "mx01.t-online.de",
+        "mx00.t-online.de"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": false,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "bpeinert@t-online.de",
+      "domain": "t-online.de",
+      "is_valid_syntax": true,
+      "username": "bpeinert"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "554 IP=135.119.238.201 - None/bad reputation. Ask your postmaster for help or to contact tobr@rx.t-online.de for reset. (NOWL)",
+      "connect_error": "banner_554"
+    }
+  }
+]
