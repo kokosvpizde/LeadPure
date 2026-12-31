@@ -1,0 +1,217 @@
+[
+  {
+    "input": "jordyvangerner00@hotmail.com",
+    "is_reachable": "unknown",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "hotmail-com.olc.protection.outlook.com"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": false,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "jordyvangerner00@hotmail.com",
+      "domain": "hotmail.com",
+      "is_valid_syntax": true,
+      "username": "jordyvangerner00"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "550 5.7.1 Unfortunately, messages from [40.124.152.1] weren't sent. Please contact your Internet service provider since part of their network is on our block list (S3140). You can also refer your prov",
+      "identity_a_refused": "mailfrom_550",
+      "identity_a_reply": "550 5.7.1 Unfortunately, messages from [40.124.152.1] weren't sent. Please contact your Internet service provider since part of their network is on our block list (S3140). You can also refer your prov",
+      "connect_error": "mailfrom_550"
+    }
+  },
+  {
+    "input": "denezer50@hotmail.com",
+    "is_reachable": "unknown",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "hotmail-com.olc.protection.outlook.com"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": false,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "denezer50@hotmail.com",
+      "domain": "hotmail.com",
+      "is_valid_syntax": true,
+      "username": "denezer50"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "550 5.7.1 Unfortunately, messages from [40.124.152.1] weren't sent. Please contact your Internet service provider since part of their network is on our block list (S3140). You can also refer your prov",
+      "identity_a_refused": "mailfrom_550",
+      "identity_a_reply": "550 5.7.1 Unfortunately, messages from [40.124.152.1] weren't sent. Please contact your Internet service provider since part of their network is on our block list (S3140). You can also refer your prov",
+      "connect_error": "mailfrom_550"
+    }
+  },
+  {
+    "input": "stab@tvnet.if.ua",
+    "is_reachable": "unknown",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": false,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "smtp.tvnet.if.ua",
+        "mail2.tvnet.if.ua",
+        "snmp3.tvnet.if.ua"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": false,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "stab@tvnet.if.ua",
+      "domain": "tvnet.if.ua",
+      "is_valid_syntax": true,
+      "username": "stab"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "connect_error": "session_timeout"
+    }
+  },
+  {
+    "input": "info@mizugaki.com",
+    "is_reachable": "unknown",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": true,
+      "is_b2c": false,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mx.mizugaki.com"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": false,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": false,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "info@mizugaki.com",
+      "domain": "mizugaki.com",
+      "is_valid_syntax": true,
+      "username": "info"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "connect_error": "session_timeout"
+    }
+  },
+  {
+    "input": "test@itnakada.com",
+    "is_reachable": "unknown",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": false,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mx.itnakada.com"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": false,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": false,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "test@itnakada.com",
+      "domain": "itnakada.com",
+      "is_valid_syntax": true,
+      "username": "test"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "connect_error": "session_timeout"
+    }
+  },
+  {
+    "input": "pia.puglisi@freenet.de",
+    "is_reachable": "safe",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mx.freenet.de"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": true,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "pia.puglisi@freenet.de",
+      "domain": "freenet.de",
+      "is_valid_syntax": true,
+      "username": "pia.puglisi"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "250 Accepted",
+      "rcpt_kind": "accepted",
+      "control_same_session": true,
+      "control_reply": "550 unrouteable address"
+    }
+  }
+]
