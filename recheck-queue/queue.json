@@ -1,0 +1,151 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-31T13:57:55.074Z",
+  "items": [
+    {
+      "id": "lp_1798725450943_55d760::dylanmckenzie@hotmail.co.uk",
+      "email": "dylanmckenzie@hotmail.co.uk",
+      "scanId": "lp_1798725450943_55d760",
+      "chunkIndex": 1,
+      "scans": [
+        {
+          "requestId": "lp_1798725450943_55d760",
+          "chunkIndex": 1
+        }
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "maxAttempts": 3,
+      "createdAt": "2026-12-31T13:57:55.074Z",
+      "updatedAt": "2026-12-31T13:57:55.074Z",
+      "scheduledFor": [
+        "2026-12-31T14:12:55.074Z",
+        "2026-12-31T19:57:55.074Z",
+        "2027-01-01T13:57:55.074Z"
+      ],
+      "nextAttemptAt": "2026-12-31T14:12:55.074Z",
+      "dispatchedAt": null,
+      "pendingBatchId": null,
+      "resolvedAt": null,
+      "resolvedVerdict": null,
+      "lastReason": "250 2.1.5 Recipient OK",
+      "history": []
+    },
+    {
+      "id": "lp_1798725450943_55d760::fjs1fr@aol.com",
+      "email": "fjs1fr@aol.com",
+      "scanId": "lp_1798725450943_55d760",
+      "chunkIndex": 1,
+      "scans": [
+        {
+          "requestId": "lp_1798725450943_55d760",
+          "chunkIndex": 1
+        }
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "maxAttempts": 3,
+      "createdAt": "2026-12-31T13:57:55.074Z",
+      "updatedAt": "2026-12-31T13:57:55.074Z",
+      "scheduledFor": [
+        "2026-12-31T14:12:55.074Z",
+        "2026-12-31T19:57:55.074Z",
+        "2027-01-01T13:57:55.074Z"
+      ],
+      "nextAttemptAt": "2026-12-31T14:12:55.074Z",
+      "dispatchedAt": null,
+      "pendingBatchId": null,
+      "resolvedAt": null,
+      "resolvedVerdict": null,
+      "lastReason": "mailfrom_550",
+      "history": []
+    },
+    {
+      "id": "lp_1798725450943_55d760::illarepadwaqft0ps@outlook.com",
+      "email": "illarepadwaqft0ps@outlook.com",
+      "scanId": "lp_1798725450943_55d760",
+      "chunkIndex": 1,
+      "scans": [
+        {
+          "requestId": "lp_1798725450943_55d760",
+          "chunkIndex": 1
+        }
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "maxAttempts": 3,
+      "createdAt": "2026-12-31T13:57:55.074Z",
+      "updatedAt": "2026-12-31T13:57:55.074Z",
+      "scheduledFor": [
+        "2026-12-31T14:12:55.074Z",
+        "2026-12-31T19:57:55.074Z",
+        "2027-01-01T13:57:55.074Z"
+      ],
+      "nextAttemptAt": "2026-12-31T14:12:55.074Z",
+      "dispatchedAt": null,
+      "pendingBatchId": null,
+      "resolvedAt": null,
+      "resolvedVerdict": null,
+      "lastReason": "250 2.1.5 Recipient OK",
+      "history": []
+    },
+    {
+      "id": "lp_1798725450943_55d760::ontisrjajkoqmmb@outlook.com",
+      "email": "ontisrjajkoqmmb@outlook.com",
+      "scanId": "lp_1798725450943_55d760",
+      "chunkIndex": 1,
+      "scans": [
+        {
+          "requestId": "lp_1798725450943_55d760",
+          "chunkIndex": 1
+        }
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "maxAttempts": 3,
+      "createdAt": "2026-12-31T13:57:55.074Z",
+      "updatedAt": "2026-12-31T13:57:55.074Z",
+      "scheduledFor": [
+        "2026-12-31T14:12:55.074Z",
+        "2026-12-31T19:57:55.074Z",
+        "2027-01-01T13:57:55.074Z"
+      ],
+      "nextAttemptAt": "2026-12-31T14:12:55.074Z",
+      "dispatchedAt": null,
+      "pendingBatchId": null,
+      "resolvedAt": null,
+      "resolvedVerdict": null,
+      "lastReason": "250 2.1.5 Recipient OK",
+      "history": []
+    },
+    {
+      "id": "lp_1798725450943_55d760::rrazo501379@hotmail.com",
+      "email": "rrazo501379@hotmail.com",
+      "scanId": "lp_1798725450943_55d760",
+      "chunkIndex": 1,
+      "scans": [
+        {
+          "requestId": "lp_1798725450943_55d760",
+          "chunkIndex": 1
+        }
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "maxAttempts": 3,
+      "createdAt": "2026-12-31T13:57:55.074Z",
+      "updatedAt": "2026-12-31T13:57:55.074Z",
+      "scheduledFor": [
+        "2026-12-31T14:12:55.074Z",
+        "2026-12-31T19:57:55.074Z",
+        "2027-01-01T13:57:55.074Z"
+      ],
+      "nextAttemptAt": "2026-12-31T14:12:55.074Z",
+      "dispatchedAt": null,
+      "pendingBatchId": null,
+      "resolvedAt": null,
+      "resolvedVerdict": null,
+      "lastReason": "250 2.1.5 Recipient OK",
+      "history": []
+    }
+  ]
+}

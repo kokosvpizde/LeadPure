@@ -1,0 +1,1632 @@
+[
+  {
+    "input": "craigdowns1965@gmail.com",
+    "is_reachable": "safe",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "gmail-smtp-in.l.google.com",
+        "alt1.gmail-smtp-in.l.google.com",
+        "alt2.gmail-smtp-in.l.google.com",
+        "alt3.gmail-smtp-in.l.google.com",
+        "alt4.gmail-smtp-in.l.google.com"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": true,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "craigdowns1965@gmail.com",
+      "domain": "gmail.com",
+      "is_valid_syntax": true,
+      "username": "craigdowns1965"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "250 2.1.5 OK 586e51a60fabf-5182afade0bsi47231020fac.51 - gsmtp",
+      "rcpt_kind": "accepted",
+      "control_same_session": true,
+      "control_reply": "550 5.1.1  https://support.google.com/mail/?p=NoSuchUser 586e51a60fabf-5182afade0bsi47231020fac.51 - gsmtp",
+      "freemail": true
+    }
+  },
+  {
+    "input": "crawfordr021@gmail.com",
+    "is_reachable": "safe",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "gmail-smtp-in.l.google.com",
+        "alt1.gmail-smtp-in.l.google.com",
+        "alt2.gmail-smtp-in.l.google.com",
+        "alt3.gmail-smtp-in.l.google.com",
+        "alt4.gmail-smtp-in.l.google.com"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": true,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "crawfordr021@gmail.com",
+      "domain": "gmail.com",
+      "is_valid_syntax": true,
+      "username": "crawfordr021"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "250 2.1.5 OK 586e51a60fabf-529167dc5b1si22229975fac.87 - gsmtp",
+      "rcpt_kind": "accepted",
+      "control_same_session": true,
+      "control_reply": "550 5.1.1  https://support.google.com/mail/?p=NoSuchUser 586e51a60fabf-529167dc5b1si22229975fac.87 - gsmtp",
+      "freemail": true
+    }
+  },
+  {
+    "input": "dagmar.haas@freenet.de",
+    "is_reachable": "safe",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mx.freenet.de"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": true,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "dagmar.haas@freenet.de",
+      "domain": "freenet.de",
+      "is_valid_syntax": true,
+      "username": "dagmar.haas"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "250 Accepted",
+      "rcpt_kind": "accepted",
+      "control_same_session": true,
+      "control_reply": "550 unrouteable address"
+    }
+  },
+  {
+    "input": "diabet@gmail.com",
+    "is_reachable": "safe",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "gmail-smtp-in.l.google.com",
+        "alt1.gmail-smtp-in.l.google.com",
+        "alt2.gmail-smtp-in.l.google.com",
+        "alt3.gmail-smtp-in.l.google.com",
+        "alt4.gmail-smtp-in.l.google.com"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": true,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "diabet@gmail.com",
+      "domain": "gmail.com",
+      "is_valid_syntax": true,
+      "username": "diabet"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "250 2.1.5 OK 586e51a60fabf-5220d96196csi33178521fac.298 - gsmtp",
+      "rcpt_kind": "accepted",
+      "control_same_session": true,
+      "control_reply": "550 5.1.1  https://support.google.com/mail/?p=NoSuchUser 586e51a60fabf-5220d96196csi33178521fac.298 - gsmtp",
+      "freemail": true
+    }
+  },
+  {
+    "input": "dylanmckenzie@hotmail.co.uk",
+    "is_reachable": "unknown",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "eur.olc.protection.outlook.com"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": false,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "dylanmckenzie@hotmail.co.uk",
+      "domain": "hotmail.co.uk",
+      "is_valid_syntax": true,
+      "username": "dylanmckenzie"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "250 2.1.5 Recipient OK",
+      "rcpt_kind": "accepted",
+      "provider_unverifiable": true
+    }
+  },
+  {
+    "input": "earharj@gmail.com",
+    "is_reachable": "safe",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "gmail-smtp-in.l.google.com",
+        "alt1.gmail-smtp-in.l.google.com",
+        "alt2.gmail-smtp-in.l.google.com",
+        "alt3.gmail-smtp-in.l.google.com",
+        "alt4.gmail-smtp-in.l.google.com"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": true,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "earharj@gmail.com",
+      "domain": "gmail.com",
+      "is_valid_syntax": true,
+      "username": "earharj"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "250 2.1.5 OK 586e51a60fabf-515af6db409si46659690fac.316 - gsmtp",
+      "rcpt_kind": "accepted",
+      "control_same_session": true,
+      "control_reply": "550 5.1.1  https://support.google.com/mail/?p=NoSuchUser 586e51a60fabf-515af6db409si46659690fac.316 - gsmtp",
+      "freemail": true
+    }
+  },
+  {
+    "input": "earlray650@gmail.com",
+    "is_reachable": "safe",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "gmail-smtp-in.l.google.com",
+        "alt1.gmail-smtp-in.l.google.com",
+        "alt2.gmail-smtp-in.l.google.com",
+        "alt3.gmail-smtp-in.l.google.com",
+        "alt4.gmail-smtp-in.l.google.com"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": true,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "earlray650@gmail.com",
+      "domain": "gmail.com",
+      "is_valid_syntax": true,
+      "username": "earlray650"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "250 2.1.5 OK 006d021491bc7-73283bb97b4si47486829eaf.65 - gsmtp",
+      "rcpt_kind": "accepted",
+      "control_same_session": true,
+      "control_reply": "550 5.1.1  https://support.google.com/mail/?p=NoSuchUser 006d021491bc7-73283bb97b4si47486829eaf.65 - gsmtp",
+      "freemail": true
+    }
+  },
+  {
+    "input": "ebabyface9@gmail.com",
+    "is_reachable": "safe",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "gmail-smtp-in.l.google.com",
+        "alt1.gmail-smtp-in.l.google.com",
+        "alt2.gmail-smtp-in.l.google.com",
+        "alt3.gmail-smtp-in.l.google.com",
+        "alt4.gmail-smtp-in.l.google.com"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": true,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "ebabyface9@gmail.com",
+      "domain": "gmail.com",
+      "is_valid_syntax": true,
+      "username": "ebabyface9"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "250 2.1.5 OK 006d021491bc7-72e6ba06eabsi52646479eaf.37 - gsmtp",
+      "rcpt_kind": "accepted",
+      "control_same_session": true,
+      "control_reply": "550 5.1.1  https://support.google.com/mail/?p=NoSuchUser 006d021491bc7-72e6ba06eabsi52646479eaf.37 - gsmtp",
+      "freemail": true
+    }
+  },
+  {
+    "input": "eddieclifton70@gmail.com",
+    "is_reachable": "safe",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "gmail-smtp-in.l.google.com",
+        "alt1.gmail-smtp-in.l.google.com",
+        "alt2.gmail-smtp-in.l.google.com",
+        "alt3.gmail-smtp-in.l.google.com",
+        "alt4.gmail-smtp-in.l.google.com"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": true,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "eddieclifton70@gmail.com",
+      "domain": "gmail.com",
+      "is_valid_syntax": true,
+      "username": "eddieclifton70"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "250 2.1.5 OK 586e51a60fabf-52903215a59si24449173fac.11 - gsmtp",
+      "rcpt_kind": "accepted",
+      "control_same_session": true,
+      "control_reply": "550 5.1.1  https://support.google.com/mail/?p=NoSuchUser 586e51a60fabf-52903215a59si24449173fac.11 - gsmtp",
+      "freemail": true
+    }
+  },
+  {
+    "input": "edmfestyfamily@gmail.com",
+    "is_reachable": "safe",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "gmail-smtp-in.l.google.com",
+        "alt1.gmail-smtp-in.l.google.com",
+        "alt2.gmail-smtp-in.l.google.com",
+        "alt3.gmail-smtp-in.l.google.com",
+        "alt4.gmail-smtp-in.l.google.com"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": true,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "edmfestyfamily@gmail.com",
+      "domain": "gmail.com",
+      "is_valid_syntax": true,
+      "username": "edmfestyfamily"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "250 2.1.5 OK 46e09a7af769-866d1fdd983si25036373a34.24 - gsmtp",
+      "rcpt_kind": "accepted",
+      "control_same_session": true,
+      "control_reply": "550 5.1.1  https://support.google.com/mail/?p=NoSuchUser 46e09a7af769-866d1fdd983si25036373a34.24 - gsmtp",
+      "freemail": true
+    }
+  },
+  {
+    "input": "eduardodavalos834@gmail.com",
+    "is_reachable": "safe",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "gmail-smtp-in.l.google.com",
+        "alt1.gmail-smtp-in.l.google.com",
+        "alt2.gmail-smtp-in.l.google.com",
+        "alt3.gmail-smtp-in.l.google.com",
+        "alt4.gmail-smtp-in.l.google.com"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": true,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "eduardodavalos834@gmail.com",
+      "domain": "gmail.com",
+      "is_valid_syntax": true,
+      "username": "eduardodavalos834"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "250 2.1.5 OK 46e09a7af769-866c9df7c2asi27427490a34.98 - gsmtp",
+      "rcpt_kind": "accepted",
+      "control_same_session": true,
+      "control_reply": "550 5.1.1  https://support.google.com/mail/?p=NoSuchUser 46e09a7af769-866c9df7c2asi27427490a34.98 - gsmtp",
+      "freemail": true
+    }
+  },
+  {
+    "input": "erection@gmail.com",
+    "is_reachable": "safe",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "gmail-smtp-in.l.google.com",
+        "alt1.gmail-smtp-in.l.google.com",
+        "alt2.gmail-smtp-in.l.google.com",
+        "alt3.gmail-smtp-in.l.google.com",
+        "alt4.gmail-smtp-in.l.google.com"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": true,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "erection@gmail.com",
+      "domain": "gmail.com",
+      "is_valid_syntax": true,
+      "username": "erection"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "250 2.1.5 OK 586e51a60fabf-5162d5e9b58si47009420fac.372 - gsmtp",
+      "rcpt_kind": "accepted",
+      "control_same_session": true,
+      "control_reply": "550 5.1.1  https://support.google.com/mail/?p=NoSuchUser 586e51a60fabf-5162d5e9b58si47009420fac.372 - gsmtp",
+      "freemail": true
+    }
+  },
+  {
+    "input": "fjs1fr@aol.com",
+    "is_reachable": "unknown",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mx-aol.mail.gm0.yahoodns.net"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": false,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "fjs1fr@aol.com",
+      "domain": "aol.com",
+      "is_valid_syntax": true,
+      "username": "fjs1fr"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "550 5.7.25 Forward-confirmed reverse DNS failed tnmpmscs",
+      "identity_a_refused": "mailfrom_550",
+      "identity_a_reply": "550 5.7.25 Forward-confirmed reverse DNS failed tnmpmscs",
+      "connect_error": "mailfrom_550"
+    }
+  },
+  {
+    "input": "fehling@gmail.com",
+    "is_reachable": "safe",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "gmail-smtp-in.l.google.com",
+        "alt1.gmail-smtp-in.l.google.com",
+        "alt2.gmail-smtp-in.l.google.com",
+        "alt3.gmail-smtp-in.l.google.com",
+        "alt4.gmail-smtp-in.l.google.com"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": true,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "fehling@gmail.com",
+      "domain": "gmail.com",
+      "is_valid_syntax": true,
+      "username": "fehling"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "250 2.1.5 OK 5614622812f47-58777ab408fsi45482572b6e.65 - gsmtp",
+      "rcpt_kind": "accepted",
+      "control_same_session": true,
+      "control_reply": "550 5.1.1  https://support.google.com/mail/?p=NoSuchUser 5614622812f47-58777ab408fsi45482572b6e.65 - gsmtp",
+      "freemail": true
+    }
+  },
+  {
+    "input": "g.debernardo@freenet.de",
+    "is_reachable": "safe",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mx.freenet.de"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": true,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "g.debernardo@freenet.de",
+      "domain": "freenet.de",
+      "is_valid_syntax": true,
+      "username": "g.debernardo"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "250 Accepted",
+      "rcpt_kind": "accepted",
+      "control_same_session": true,
+      "control_reply": "550 unrouteable address"
+    }
+  },
+  {
+    "input": "ghbbuu@gmail.com",
+    "is_reachable": "safe",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "gmail-smtp-in.l.google.com",
+        "alt1.gmail-smtp-in.l.google.com",
+        "alt2.gmail-smtp-in.l.google.com",
+        "alt3.gmail-smtp-in.l.google.com",
+        "alt4.gmail-smtp-in.l.google.com"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": true,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "ghbbuu@gmail.com",
+      "domain": "gmail.com",
+      "is_valid_syntax": true,
+      "username": "ghbbuu"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "250 2.1.5 OK 006d021491bc7-73283bb97b4si47486887eaf.65 - gsmtp",
+      "rcpt_kind": "accepted",
+      "control_same_session": true,
+      "control_reply": "550 5.1.1  https://support.google.com/mail/?p=NoSuchUser 006d021491bc7-73283bb97b4si47486887eaf.65 - gsmtp",
+      "freemail": true
+    }
+  },
+  {
+    "input": "illarepadwaqft0ps@outlook.com",
+    "is_reachable": "unknown",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "outlook-com.olc.protection.outlook.com"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": false,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "illarepadwaqft0ps@outlook.com",
+      "domain": "outlook.com",
+      "is_valid_syntax": true,
+      "username": "illarepadwaqft0ps"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "250 2.1.5 Recipient OK",
+      "rcpt_kind": "accepted",
+      "provider_unverifiable": true
+    }
+  },
+  {
+    "input": "jimpozzuoli@gmail.com",
+    "is_reachable": "safe",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "gmail-smtp-in.l.google.com",
+        "alt1.gmail-smtp-in.l.google.com",
+        "alt2.gmail-smtp-in.l.google.com",
+        "alt3.gmail-smtp-in.l.google.com",
+        "alt4.gmail-smtp-in.l.google.com"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": true,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "jimpozzuoli@gmail.com",
+      "domain": "gmail.com",
+      "is_valid_syntax": true,
+      "username": "jimpozzuoli"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "250 2.1.5 OK 006d021491bc7-72e6e68bbdasi54388285eaf.75 - gsmtp",
+      "rcpt_kind": "accepted",
+      "control_same_session": true,
+      "control_reply": "550 5.1.1  https://support.google.com/mail/?p=NoSuchUser 006d021491bc7-72e6e68bbdasi54388285eaf.75 - gsmtp",
+      "freemail": true
+    }
+  },
+  {
+    "input": "jimnealson@gmail.com",
+    "is_reachable": "safe",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "gmail-smtp-in.l.google.com",
+        "alt1.gmail-smtp-in.l.google.com",
+        "alt2.gmail-smtp-in.l.google.com",
+        "alt3.gmail-smtp-in.l.google.com",
+        "alt4.gmail-smtp-in.l.google.com"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": true,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "jimnealson@gmail.com",
+      "domain": "gmail.com",
+      "is_valid_syntax": true,
+      "username": "jimnealson"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "250 2.1.5 OK 5614622812f47-58565b98865si47192930b6e.81 - gsmtp",
+      "rcpt_kind": "accepted",
+      "control_same_session": true,
+      "control_reply": "550 5.1.1  https://support.google.com/mail/?p=NoSuchUser 5614622812f47-58565b98865si47192930b6e.81 - gsmtp",
+      "freemail": true
+    }
+  },
+  {
+    "input": "jimstephens1234@gmail.com",
+    "is_reachable": "safe",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "gmail-smtp-in.l.google.com",
+        "alt1.gmail-smtp-in.l.google.com",
+        "alt2.gmail-smtp-in.l.google.com",
+        "alt3.gmail-smtp-in.l.google.com",
+        "alt4.gmail-smtp-in.l.google.com"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": true,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "jimstephens1234@gmail.com",
+      "domain": "gmail.com",
+      "is_valid_syntax": true,
+      "username": "jimstephens1234"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "250 2.1.5 OK 5614622812f47-58a07f1d8a3si39458572b6e.87 - gsmtp",
+      "rcpt_kind": "accepted",
+      "control_same_session": true,
+      "control_reply": "550 5.1.1  https://support.google.com/mail/?p=NoSuchUser 5614622812f47-58a07f1d8a3si39458572b6e.87 - gsmtp",
+      "freemail": true
+    }
+  },
+  {
+    "input": "jimuelalagon@gmail.com",
+    "is_reachable": "safe",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "gmail-smtp-in.l.google.com",
+        "alt1.gmail-smtp-in.l.google.com",
+        "alt2.gmail-smtp-in.l.google.com",
+        "alt3.gmail-smtp-in.l.google.com",
+        "alt4.gmail-smtp-in.l.google.com"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": true,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "jimuelalagon@gmail.com",
+      "domain": "gmail.com",
+      "is_valid_syntax": true,
+      "username": "jimuelalagon"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "250 2.1.5 OK 586e51a60fabf-529b6af3c38si21590909fac.134 - gsmtp",
+      "rcpt_kind": "accepted",
+      "control_same_session": true,
+      "control_reply": "550 5.1.1  https://support.google.com/mail/?p=NoSuchUser 586e51a60fabf-529b6af3c38si21590909fac.134 - gsmtp",
+      "freemail": true
+    }
+  },
+  {
+    "input": "jimysmith2007@gmail.com",
+    "is_reachable": "safe",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "gmail-smtp-in.l.google.com",
+        "alt1.gmail-smtp-in.l.google.com",
+        "alt2.gmail-smtp-in.l.google.com",
+        "alt3.gmail-smtp-in.l.google.com",
+        "alt4.gmail-smtp-in.l.google.com"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": true,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "jimysmith2007@gmail.com",
+      "domain": "gmail.com",
+      "is_valid_syntax": true,
+      "username": "jimysmith2007"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "250 2.1.5 OK 586e51a60fabf-5162d5e9abasi44548521fac.206 - gsmtp",
+      "rcpt_kind": "accepted",
+      "control_same_session": true,
+      "control_reply": "550 5.1.1  https://support.google.com/mail/?p=NoSuchUser 586e51a60fabf-5162d5e9abasi44548521fac.206 - gsmtp",
+      "freemail": true
+    }
+  },
+  {
+    "input": "jingharn4152@gmail.com",
+    "is_reachable": "safe",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "gmail-smtp-in.l.google.com",
+        "alt1.gmail-smtp-in.l.google.com",
+        "alt2.gmail-smtp-in.l.google.com",
+        "alt3.gmail-smtp-in.l.google.com",
+        "alt4.gmail-smtp-in.l.google.com"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": true,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "jingharn4152@gmail.com",
+      "domain": "gmail.com",
+      "is_valid_syntax": true,
+      "username": "jingharn4152"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "250 2.1.5 OK 586e51a60fabf-52923311bfbsi22279758fac.191 - gsmtp",
+      "rcpt_kind": "accepted",
+      "control_same_session": true,
+      "control_reply": "550 5.1.1  https://support.google.com/mail/?p=NoSuchUser 586e51a60fabf-52923311bfbsi22279758fac.191 - gsmtp",
+      "freemail": true
+    }
+  },
+  {
+    "input": "jinkxpanda@gmail.com",
+    "is_reachable": "safe",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "gmail-smtp-in.l.google.com",
+        "alt1.gmail-smtp-in.l.google.com",
+        "alt2.gmail-smtp-in.l.google.com",
+        "alt3.gmail-smtp-in.l.google.com",
+        "alt4.gmail-smtp-in.l.google.com"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": true,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "jinkxpanda@gmail.com",
+      "domain": "gmail.com",
+      "is_valid_syntax": true,
+      "username": "jinkxpanda"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "250 2.1.5 OK 006d021491bc7-72e601911f2si53054224eaf.5 - gsmtp",
+      "rcpt_kind": "accepted",
+      "control_same_session": true,
+      "control_reply": "550 5.1.1  https://support.google.com/mail/?p=NoSuchUser 006d021491bc7-72e601911f2si53054224eaf.5 - gsmtp",
+      "freemail": true
+    }
+  },
+  {
+    "input": "js874697@gmail.com",
+    "is_reachable": "safe",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "gmail-smtp-in.l.google.com",
+        "alt1.gmail-smtp-in.l.google.com",
+        "alt2.gmail-smtp-in.l.google.com",
+        "alt3.gmail-smtp-in.l.google.com",
+        "alt4.gmail-smtp-in.l.google.com"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": true,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "js874697@gmail.com",
+      "domain": "gmail.com",
+      "is_valid_syntax": true,
+      "username": "js874697"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "250 2.1.5 OK 46e09a7af769-866c9df7c2asi27427581a34.98 - gsmtp",
+      "rcpt_kind": "accepted",
+      "control_same_session": true,
+      "control_reply": "550 5.1.1  https://support.google.com/mail/?p=NoSuchUser 46e09a7af769-866c9df7c2asi27427581a34.98 - gsmtp",
+      "freemail": true
+    }
+  },
+  {
+    "input": "medica@gmail.com",
+    "is_reachable": "safe",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "gmail-smtp-in.l.google.com",
+        "alt1.gmail-smtp-in.l.google.com",
+        "alt2.gmail-smtp-in.l.google.com",
+        "alt3.gmail-smtp-in.l.google.com",
+        "alt4.gmail-smtp-in.l.google.com"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": true,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "medica@gmail.com",
+      "domain": "gmail.com",
+      "is_valid_syntax": true,
+      "username": "medica"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "250 2.1.5 OK 46e09a7af769-868968db573si742085a34.92 - gsmtp",
+      "rcpt_kind": "accepted",
+      "control_same_session": true,
+      "control_reply": "550 5.1.1  https://support.google.com/mail/?p=NoSuchUser 46e09a7af769-868968db573si742085a34.92 - gsmtp",
+      "freemail": true
+    }
+  },
+  {
+    "input": "medizin@gmail.com",
+    "is_reachable": "safe",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "gmail-smtp-in.l.google.com",
+        "alt1.gmail-smtp-in.l.google.com",
+        "alt2.gmail-smtp-in.l.google.com",
+        "alt3.gmail-smtp-in.l.google.com",
+        "alt4.gmail-smtp-in.l.google.com"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": true,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "medizin@gmail.com",
+      "domain": "gmail.com",
+      "is_valid_syntax": true,
+      "username": "medizin"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "250 2.1.5 OK 46e09a7af769-86854d39518si19670547a34.136 - gsmtp",
+      "rcpt_kind": "accepted",
+      "control_same_session": true,
+      "control_reply": "550 5.1.1  https://support.google.com/mail/?p=NoSuchUser 46e09a7af769-86854d39518si19670547a34.136 - gsmtp",
+      "freemail": true
+    }
+  },
+  {
+    "input": "nbilliewhitly@gmail.com",
+    "is_reachable": "safe",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "gmail-smtp-in.l.google.com",
+        "alt1.gmail-smtp-in.l.google.com",
+        "alt2.gmail-smtp-in.l.google.com",
+        "alt3.gmail-smtp-in.l.google.com",
+        "alt4.gmail-smtp-in.l.google.com"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": true,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "nbilliewhitly@gmail.com",
+      "domain": "gmail.com",
+      "is_valid_syntax": true,
+      "username": "nbilliewhitly"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "250 2.1.5 OK 586e51a60fabf-524fe86c301si28627029fac.332 - gsmtp",
+      "rcpt_kind": "accepted",
+      "control_same_session": true,
+      "control_reply": "550 5.1.1  https://support.google.com/mail/?p=NoSuchUser 586e51a60fabf-524fe86c301si28627029fac.332 - gsmtp",
+      "freemail": true
+    }
+  },
+  {
+    "input": "nc978979@gmail.com",
+    "is_reachable": "safe",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "gmail-smtp-in.l.google.com",
+        "alt1.gmail-smtp-in.l.google.com",
+        "alt2.gmail-smtp-in.l.google.com",
+        "alt3.gmail-smtp-in.l.google.com",
+        "alt4.gmail-smtp-in.l.google.com"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": true,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "nc978979@gmail.com",
+      "domain": "gmail.com",
+      "is_valid_syntax": true,
+      "username": "nc978979"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "250 2.1.5 OK 586e51a60fabf-522805a77cesi35645232fac.159 - gsmtp",
+      "rcpt_kind": "accepted",
+      "control_same_session": true,
+      "control_reply": "550 5.1.1  https://support.google.com/mail/?p=NoSuchUser 586e51a60fabf-522805a77cesi35645232fac.159 - gsmtp",
+      "freemail": true
+    }
+  },
+  {
+    "input": "nchen07x@gmail.com",
+    "is_reachable": "safe",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "gmail-smtp-in.l.google.com",
+        "alt1.gmail-smtp-in.l.google.com",
+        "alt2.gmail-smtp-in.l.google.com",
+        "alt3.gmail-smtp-in.l.google.com",
+        "alt4.gmail-smtp-in.l.google.com"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": true,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "nchen07x@gmail.com",
+      "domain": "gmail.com",
+      "is_valid_syntax": true,
+      "username": "nchen07x"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "250 2.1.5 OK 586e51a60fabf-51d486075ebsi34719598fac.100 - gsmtp",
+      "rcpt_kind": "accepted",
+      "control_same_session": true,
+      "control_reply": "550 5.1.1  https://support.google.com/mail/?p=NoSuchUser 586e51a60fabf-51d486075ebsi34719598fac.100 - gsmtp",
+      "freemail": true
+    }
+  },
+  {
+    "input": "ncubelatitia@gmail.com",
+    "is_reachable": "safe",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "gmail-smtp-in.l.google.com",
+        "alt1.gmail-smtp-in.l.google.com",
+        "alt2.gmail-smtp-in.l.google.com",
+        "alt3.gmail-smtp-in.l.google.com",
+        "alt4.gmail-smtp-in.l.google.com"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": true,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "ncubelatitia@gmail.com",
+      "domain": "gmail.com",
+      "is_valid_syntax": true,
+      "username": "ncubelatitia"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "250 2.1.5 OK 586e51a60fabf-5120faef6besi53598792fac.381 - gsmtp",
+      "rcpt_kind": "accepted",
+      "control_same_session": true,
+      "control_reply": "550 5.1.1  https://support.google.com/mail/?p=NoSuchUser 586e51a60fabf-5120faef6besi53598792fac.381 - gsmtp",
+      "freemail": true
+    }
+  },
+  {
+    "input": "ndamay05@gmail.com",
+    "is_reachable": "safe",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "gmail-smtp-in.l.google.com",
+        "alt1.gmail-smtp-in.l.google.com",
+        "alt2.gmail-smtp-in.l.google.com",
+        "alt3.gmail-smtp-in.l.google.com",
+        "alt4.gmail-smtp-in.l.google.com"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": true,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "ndamay05@gmail.com",
+      "domain": "gmail.com",
+      "is_valid_syntax": true,
+      "username": "ndamay05"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "250 2.1.5 OK 46e09a7af769-8664d229f59si53141447a34.139 - gsmtp",
+      "rcpt_kind": "accepted",
+      "control_same_session": true,
+      "control_reply": "550 5.1.1  https://support.google.com/mail/?p=NoSuchUser 46e09a7af769-8664d229f59si53141447a34.139 - gsmtp",
+      "freemail": true
+    }
+  },
+  {
+    "input": "nde886@gmail.com",
+    "is_reachable": "safe",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "gmail-smtp-in.l.google.com",
+        "alt1.gmail-smtp-in.l.google.com",
+        "alt2.gmail-smtp-in.l.google.com",
+        "alt3.gmail-smtp-in.l.google.com",
+        "alt4.gmail-smtp-in.l.google.com"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": true,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "nde886@gmail.com",
+      "domain": "gmail.com",
+      "is_valid_syntax": true,
+      "username": "nde886"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "250 2.1.5 OK 586e51a60fabf-528449da129si25846699fac.56 - gsmtp",
+      "rcpt_kind": "accepted",
+      "control_same_session": true,
+      "control_reply": "550 5.1.1  https://support.google.com/mail/?p=NoSuchUser 586e51a60fabf-528449da129si25846699fac.56 - gsmtp",
+      "freemail": true
+    }
+  },
+  {
+    "input": "ontisrjajkoqmmb@outlook.com",
+    "is_reachable": "unknown",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "outlook-com.olc.protection.outlook.com"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": false,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "ontisrjajkoqmmb@outlook.com",
+      "domain": "outlook.com",
+      "is_valid_syntax": true,
+      "username": "ontisrjajkoqmmb"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "250 2.1.5 Recipient OK",
+      "rcpt_kind": "accepted",
+      "provider_unverifiable": true
+    }
+  },
+  {
+    "input": "posture.ajvxl@tengotupiso.es",
+    "is_reachable": "risky",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": false,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mail.javiervalencia.net"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": true,
+      "is_deliverable": true,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "posture.ajvxl@tengotupiso.es",
+      "domain": "tengotupiso.es",
+      "is_valid_syntax": true,
+      "username": "posture.ajvxl"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "250 2.1.0 now on the list",
+      "rcpt_kind": "accepted",
+      "control_reply": "250 2.1.0 now on the list"
+    }
+  },
+  {
+    "input": "rrazo501379@hotmail.com",
+    "is_reachable": "unknown",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "hotmail-com.olc.protection.outlook.com"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": false,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "rrazo501379@hotmail.com",
+      "domain": "hotmail.com",
+      "is_valid_syntax": true,
+      "username": "rrazo501379"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "250 2.1.5 Recipient OK",
+      "rcpt_kind": "accepted",
+      "provider_unverifiable": true
+    }
+  },
+  {
+    "input": "rrp54321rs@gmail.com",
+    "is_reachable": "safe",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "gmail-smtp-in.l.google.com",
+        "alt1.gmail-smtp-in.l.google.com",
+        "alt2.gmail-smtp-in.l.google.com",
+        "alt3.gmail-smtp-in.l.google.com",
+        "alt4.gmail-smtp-in.l.google.com"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": true,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "rrp54321rs@gmail.com",
+      "domain": "gmail.com",
+      "is_valid_syntax": true,
+      "username": "rrp54321rs"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "250 2.1.5 OK 586e51a60fabf-52341630822si30376475fac.46 - gsmtp",
+      "rcpt_kind": "accepted",
+      "control_same_session": true,
+      "control_reply": "550 5.1.1  https://support.google.com/mail/?p=NoSuchUser 586e51a60fabf-52341630822si30376475fac.46 - gsmtp",
+      "freemail": true
+    }
+  },
+  {
+    "input": "rrus_kutuzov@mail.ru",
+    "is_reachable": "risky",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mxs.mail.ru"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": true,
+      "is_deliverable": true,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "rrus_kutuzov@mail.ru",
+      "domain": "mail.ru",
+      "is_valid_syntax": true,
+      "username": "rrus_kutuzov"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "250 Go ahead",
+      "rcpt_kind": "accepted",
+      "control_same_session": true,
+      "control_reply": "250 Go ahead"
+    }
+  },
+  {
+    "input": "rs694502@gmail.com",
+    "is_reachable": "safe",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "gmail-smtp-in.l.google.com",
+        "alt1.gmail-smtp-in.l.google.com",
+        "alt2.gmail-smtp-in.l.google.com",
+        "alt3.gmail-smtp-in.l.google.com",
+        "alt4.gmail-smtp-in.l.google.com"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": true,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "rs694502@gmail.com",
+      "domain": "gmail.com",
+      "is_valid_syntax": true,
+      "username": "rs694502"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "250 2.1.5 OK 46e09a7af769-866a9352aaasi32798883a34.65 - gsmtp",
+      "rcpt_kind": "accepted",
+      "control_same_session": true,
+      "control_reply": "550 5.1.1  https://support.google.com/mail/?p=NoSuchUser 46e09a7af769-866a9352aaasi32798883a34.65 - gsmtp",
+      "freemail": true
+    }
+  },
+  {
+    "input": "rshgy601@gmail.com",
+    "is_reachable": "safe",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "gmail-smtp-in.l.google.com",
+        "alt1.gmail-smtp-in.l.google.com",
+        "alt2.gmail-smtp-in.l.google.com",
+        "alt3.gmail-smtp-in.l.google.com",
+        "alt4.gmail-smtp-in.l.google.com"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": true,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "rshgy601@gmail.com",
+      "domain": "gmail.com",
+      "is_valid_syntax": true,
+      "username": "rshgy601"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "250 2.1.5 OK 006d021491bc7-72e6dcdd654si51486855eaf.64 - gsmtp",
+      "rcpt_kind": "accepted",
+      "control_same_session": true,
+      "control_reply": "550 5.1.1  https://support.google.com/mail/?p=NoSuchUser 006d021491bc7-72e6dcdd654si51486855eaf.64 - gsmtp",
+      "freemail": true
+    }
+  }
+]
