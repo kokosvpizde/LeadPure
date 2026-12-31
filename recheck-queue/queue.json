@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T14:12:55.001Z",
+  "updatedAt": "2026-12-31T14:13:06.965Z",
   "items": [
     {
       "id": "lp_1798725450943_55d760::dylanmckenzie@hotmail.co.uk",
@@ -5505,6 +5505,1137 @@
         "2027-01-01T14:12:55.001Z"
       ],
       "nextAttemptAt": "2026-12-31T14:27:55.001Z",
+      "dispatchedAt": null,
+      "pendingBatchId": null,
+      "resolvedAt": null,
+      "resolvedVerdict": null,
+      "lastReason": "banner_554",
+      "history": []
+    },
+    {
+      "id": "lp_1798726338074_66fa69::thomas.spandoeck@t-online.de",
+      "email": "thomas.spandoeck@t-online.de",
+      "scanId": "lp_1798726338074_66fa69",
+      "chunkIndex": 7,
+      "scans": [
+        {
+          "requestId": "lp_1798726338074_66fa69",
+          "chunkIndex": 7
+        }
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "maxAttempts": 3,
+      "createdAt": "2026-12-31T14:13:06.965Z",
+      "updatedAt": "2026-12-31T14:13:06.965Z",
+      "scheduledFor": [
+        "2026-12-31T14:28:06.965Z",
+        "2026-12-31T20:13:06.965Z",
+        "2027-01-01T14:13:06.965Z"
+      ],
+      "nextAttemptAt": "2026-12-31T14:28:06.965Z",
+      "dispatchedAt": null,
+      "pendingBatchId": null,
+      "resolvedAt": null,
+      "resolvedVerdict": null,
+      "lastReason": "banner_554",
+      "history": []
+    },
+    {
+      "id": "lp_1798726338074_66fa69::lukaszg90@t-online.de",
+      "email": "lukaszg90@t-online.de",
+      "scanId": "lp_1798726338074_66fa69",
+      "chunkIndex": 7,
+      "scans": [
+        {
+          "requestId": "lp_1798726338074_66fa69",
+          "chunkIndex": 7
+        }
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "maxAttempts": 3,
+      "createdAt": "2026-12-31T14:13:06.965Z",
+      "updatedAt": "2026-12-31T14:13:06.965Z",
+      "scheduledFor": [
+        "2026-12-31T14:28:06.965Z",
+        "2026-12-31T20:13:06.965Z",
+        "2027-01-01T14:13:06.965Z"
+      ],
+      "nextAttemptAt": "2026-12-31T14:28:06.965Z",
+      "dispatchedAt": null,
+      "pendingBatchId": null,
+      "resolvedAt": null,
+      "resolvedVerdict": null,
+      "lastReason": "banner_554",
+      "history": []
+    },
+    {
+      "id": "lp_1798726338074_66fa69::ingo.schwegler@t-online.de",
+      "email": "ingo.schwegler@t-online.de",
+      "scanId": "lp_1798726338074_66fa69",
+      "chunkIndex": 7,
+      "scans": [
+        {
+          "requestId": "lp_1798726338074_66fa69",
+          "chunkIndex": 7
+        }
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "maxAttempts": 3,
+      "createdAt": "2026-12-31T14:13:06.965Z",
+      "updatedAt": "2026-12-31T14:13:06.965Z",
+      "scheduledFor": [
+        "2026-12-31T14:28:06.965Z",
+        "2026-12-31T20:13:06.965Z",
+        "2027-01-01T14:13:06.965Z"
+      ],
+      "nextAttemptAt": "2026-12-31T14:28:06.965Z",
+      "dispatchedAt": null,
+      "pendingBatchId": null,
+      "resolvedAt": null,
+      "resolvedVerdict": null,
+      "lastReason": "banner_554",
+      "history": []
+    },
+    {
+      "id": "lp_1798726338074_66fa69::peter-eisenmenger@t-online.de",
+      "email": "peter-eisenmenger@t-online.de",
+      "scanId": "lp_1798726338074_66fa69",
+      "chunkIndex": 7,
+      "scans": [
+        {
+          "requestId": "lp_1798726338074_66fa69",
+          "chunkIndex": 7
+        }
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "maxAttempts": 3,
+      "createdAt": "2026-12-31T14:13:06.965Z",
+      "updatedAt": "2026-12-31T14:13:06.965Z",
+      "scheduledFor": [
+        "2026-12-31T14:28:06.965Z",
+        "2026-12-31T20:13:06.965Z",
+        "2027-01-01T14:13:06.965Z"
+      ],
+      "nextAttemptAt": "2026-12-31T14:28:06.965Z",
+      "dispatchedAt": null,
+      "pendingBatchId": null,
+      "resolvedAt": null,
+      "resolvedVerdict": null,
+      "lastReason": "banner_554",
+      "history": []
+    },
+    {
+      "id": "lp_1798726338074_66fa69::steffenschulze2@t-online.de",
+      "email": "steffenschulze2@t-online.de",
+      "scanId": "lp_1798726338074_66fa69",
+      "chunkIndex": 7,
+      "scans": [
+        {
+          "requestId": "lp_1798726338074_66fa69",
+          "chunkIndex": 7
+        }
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "maxAttempts": 3,
+      "createdAt": "2026-12-31T14:13:06.965Z",
+      "updatedAt": "2026-12-31T14:13:06.965Z",
+      "scheduledFor": [
+        "2026-12-31T14:28:06.965Z",
+        "2026-12-31T20:13:06.965Z",
+        "2027-01-01T14:13:06.965Z"
+      ],
+      "nextAttemptAt": "2026-12-31T14:28:06.965Z",
+      "dispatchedAt": null,
+      "pendingBatchId": null,
+      "resolvedAt": null,
+      "resolvedVerdict": null,
+      "lastReason": "banner_554",
+      "history": []
+    },
+    {
+      "id": "lp_1798726338074_66fa69::al-scheidt@t-online.de",
+      "email": "al-scheidt@t-online.de",
+      "scanId": "lp_1798726338074_66fa69",
+      "chunkIndex": 7,
+      "scans": [
+        {
+          "requestId": "lp_1798726338074_66fa69",
+          "chunkIndex": 7
+        }
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "maxAttempts": 3,
+      "createdAt": "2026-12-31T14:13:06.965Z",
+      "updatedAt": "2026-12-31T14:13:06.965Z",
+      "scheduledFor": [
+        "2026-12-31T14:28:06.965Z",
+        "2026-12-31T20:13:06.965Z",
+        "2027-01-01T14:13:06.965Z"
+      ],
+      "nextAttemptAt": "2026-12-31T14:28:06.965Z",
+      "dispatchedAt": null,
+      "pendingBatchId": null,
+      "resolvedAt": null,
+      "resolvedVerdict": null,
+      "lastReason": "banner_554",
+      "history": []
+    },
+    {
+      "id": "lp_1798726338074_66fa69::wiktorwagner@web.de",
+      "email": "wiktorwagner@web.de",
+      "scanId": "lp_1798726338074_66fa69",
+      "chunkIndex": 7,
+      "scans": [
+        {
+          "requestId": "lp_1798726338074_66fa69",
+          "chunkIndex": 7
+        }
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "maxAttempts": 3,
+      "createdAt": "2026-12-31T14:13:06.965Z",
+      "updatedAt": "2026-12-31T14:13:06.965Z",
+      "scheduledFor": [
+        "2026-12-31T14:28:06.965Z",
+        "2026-12-31T20:13:06.965Z",
+        "2027-01-01T14:13:06.965Z"
+      ],
+      "nextAttemptAt": "2026-12-31T14:28:06.965Z",
+      "dispatchedAt": null,
+      "pendingBatchId": null,
+      "resolvedAt": null,
+      "resolvedVerdict": null,
+      "lastReason": "banner_554",
+      "history": []
+    },
+    {
+      "id": "lp_1798726338074_66fa69::poland.s@t-online.de",
+      "email": "poland.s@t-online.de",
+      "scanId": "lp_1798726338074_66fa69",
+      "chunkIndex": 7,
+      "scans": [
+        {
+          "requestId": "lp_1798726338074_66fa69",
+          "chunkIndex": 7
+        }
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "maxAttempts": 3,
+      "createdAt": "2026-12-31T14:13:06.965Z",
+      "updatedAt": "2026-12-31T14:13:06.965Z",
+      "scheduledFor": [
+        "2026-12-31T14:28:06.965Z",
+        "2026-12-31T20:13:06.965Z",
+        "2027-01-01T14:13:06.965Z"
+      ],
+      "nextAttemptAt": "2026-12-31T14:28:06.965Z",
+      "dispatchedAt": null,
+      "pendingBatchId": null,
+      "resolvedAt": null,
+      "resolvedVerdict": null,
+      "lastReason": "banner_554",
+      "history": []
+    },
+    {
+      "id": "lp_1798726338074_66fa69::benjamin-k-94@t-online.de",
+      "email": "benjamin-k-94@t-online.de",
+      "scanId": "lp_1798726338074_66fa69",
+      "chunkIndex": 7,
+      "scans": [
+        {
+          "requestId": "lp_1798726338074_66fa69",
+          "chunkIndex": 7
+        }
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "maxAttempts": 3,
+      "createdAt": "2026-12-31T14:13:06.965Z",
+      "updatedAt": "2026-12-31T14:13:06.965Z",
+      "scheduledFor": [
+        "2026-12-31T14:28:06.965Z",
+        "2026-12-31T20:13:06.965Z",
+        "2027-01-01T14:13:06.965Z"
+      ],
+      "nextAttemptAt": "2026-12-31T14:28:06.965Z",
+      "dispatchedAt": null,
+      "pendingBatchId": null,
+      "resolvedAt": null,
+      "resolvedVerdict": null,
+      "lastReason": "banner_554",
+      "history": []
+    },
+    {
+      "id": "lp_1798726338074_66fa69::g.lux@t-online.de",
+      "email": "g.lux@t-online.de",
+      "scanId": "lp_1798726338074_66fa69",
+      "chunkIndex": 7,
+      "scans": [
+        {
+          "requestId": "lp_1798726338074_66fa69",
+          "chunkIndex": 7
+        }
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "maxAttempts": 3,
+      "createdAt": "2026-12-31T14:13:06.965Z",
+      "updatedAt": "2026-12-31T14:13:06.965Z",
+      "scheduledFor": [
+        "2026-12-31T14:28:06.965Z",
+        "2026-12-31T20:13:06.965Z",
+        "2027-01-01T14:13:06.965Z"
+      ],
+      "nextAttemptAt": "2026-12-31T14:28:06.965Z",
+      "dispatchedAt": null,
+      "pendingBatchId": null,
+      "resolvedAt": null,
+      "resolvedVerdict": null,
+      "lastReason": "banner_554",
+      "history": []
+    },
+    {
+      "id": "lp_1798726338074_66fa69::marymane9812@t-online.de",
+      "email": "marymane9812@t-online.de",
+      "scanId": "lp_1798726338074_66fa69",
+      "chunkIndex": 7,
+      "scans": [
+        {
+          "requestId": "lp_1798726338074_66fa69",
+          "chunkIndex": 7
+        }
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "maxAttempts": 3,
+      "createdAt": "2026-12-31T14:13:06.965Z",
+      "updatedAt": "2026-12-31T14:13:06.965Z",
+      "scheduledFor": [
+        "2026-12-31T14:28:06.965Z",
+        "2026-12-31T20:13:06.965Z",
+        "2027-01-01T14:13:06.965Z"
+      ],
+      "nextAttemptAt": "2026-12-31T14:28:06.965Z",
+      "dispatchedAt": null,
+      "pendingBatchId": null,
+      "resolvedAt": null,
+      "resolvedVerdict": null,
+      "lastReason": "banner_554",
+      "history": []
+    },
+    {
+      "id": "lp_1798726338074_66fa69::wolfgang.wigger@t-online.de",
+      "email": "wolfgang.wigger@t-online.de",
+      "scanId": "lp_1798726338074_66fa69",
+      "chunkIndex": 7,
+      "scans": [
+        {
+          "requestId": "lp_1798726338074_66fa69",
+          "chunkIndex": 7
+        }
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "maxAttempts": 3,
+      "createdAt": "2026-12-31T14:13:06.965Z",
+      "updatedAt": "2026-12-31T14:13:06.965Z",
+      "scheduledFor": [
+        "2026-12-31T14:28:06.965Z",
+        "2026-12-31T20:13:06.965Z",
+        "2027-01-01T14:13:06.965Z"
+      ],
+      "nextAttemptAt": "2026-12-31T14:28:06.965Z",
+      "dispatchedAt": null,
+      "pendingBatchId": null,
+      "resolvedAt": null,
+      "resolvedVerdict": null,
+      "lastReason": "banner_554",
+      "history": []
+    },
+    {
+      "id": "lp_1798726338074_66fa69::franziska.blechter@gmx.de",
+      "email": "franziska.blechter@gmx.de",
+      "scanId": "lp_1798726338074_66fa69",
+      "chunkIndex": 7,
+      "scans": [
+        {
+          "requestId": "lp_1798726338074_66fa69",
+          "chunkIndex": 7
+        }
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "maxAttempts": 3,
+      "createdAt": "2026-12-31T14:13:06.965Z",
+      "updatedAt": "2026-12-31T14:13:06.965Z",
+      "scheduledFor": [
+        "2026-12-31T14:28:06.965Z",
+        "2026-12-31T20:13:06.965Z",
+        "2027-01-01T14:13:06.965Z"
+      ],
+      "nextAttemptAt": "2026-12-31T14:28:06.965Z",
+      "dispatchedAt": null,
+      "pendingBatchId": null,
+      "resolvedAt": null,
+      "resolvedVerdict": null,
+      "lastReason": "banner_554",
+      "history": []
+    },
+    {
+      "id": "lp_1798726338074_66fa69::neusejens@t-online.de",
+      "email": "neusejens@t-online.de",
+      "scanId": "lp_1798726338074_66fa69",
+      "chunkIndex": 7,
+      "scans": [
+        {
+          "requestId": "lp_1798726338074_66fa69",
+          "chunkIndex": 7
+        }
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "maxAttempts": 3,
+      "createdAt": "2026-12-31T14:13:06.965Z",
+      "updatedAt": "2026-12-31T14:13:06.965Z",
+      "scheduledFor": [
+        "2026-12-31T14:28:06.965Z",
+        "2026-12-31T20:13:06.965Z",
+        "2027-01-01T14:13:06.965Z"
+      ],
+      "nextAttemptAt": "2026-12-31T14:28:06.965Z",
+      "dispatchedAt": null,
+      "pendingBatchId": null,
+      "resolvedAt": null,
+      "resolvedVerdict": null,
+      "lastReason": "banner_554",
+      "history": []
+    },
+    {
+      "id": "lp_1798726338074_66fa69::performance93@t-online.de",
+      "email": "performance93@t-online.de",
+      "scanId": "lp_1798726338074_66fa69",
+      "chunkIndex": 7,
+      "scans": [
+        {
+          "requestId": "lp_1798726338074_66fa69",
+          "chunkIndex": 7
+        }
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "maxAttempts": 3,
+      "createdAt": "2026-12-31T14:13:06.965Z",
+      "updatedAt": "2026-12-31T14:13:06.965Z",
+      "scheduledFor": [
+        "2026-12-31T14:28:06.965Z",
+        "2026-12-31T20:13:06.965Z",
+        "2027-01-01T14:13:06.965Z"
+      ],
+      "nextAttemptAt": "2026-12-31T14:28:06.965Z",
+      "dispatchedAt": null,
+      "pendingBatchId": null,
+      "resolvedAt": null,
+      "resolvedVerdict": null,
+      "lastReason": "banner_554",
+      "history": []
+    },
+    {
+      "id": "lp_1798726338074_66fa69::daniela.landerte@gmx.de",
+      "email": "daniela.landerte@gmx.de",
+      "scanId": "lp_1798726338074_66fa69",
+      "chunkIndex": 7,
+      "scans": [
+        {
+          "requestId": "lp_1798726338074_66fa69",
+          "chunkIndex": 7
+        }
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "maxAttempts": 3,
+      "createdAt": "2026-12-31T14:13:06.965Z",
+      "updatedAt": "2026-12-31T14:13:06.965Z",
+      "scheduledFor": [
+        "2026-12-31T14:28:06.965Z",
+        "2026-12-31T20:13:06.965Z",
+        "2027-01-01T14:13:06.965Z"
+      ],
+      "nextAttemptAt": "2026-12-31T14:28:06.965Z",
+      "dispatchedAt": null,
+      "pendingBatchId": null,
+      "resolvedAt": null,
+      "resolvedVerdict": null,
+      "lastReason": "banner_554",
+      "history": []
+    },
+    {
+      "id": "lp_1798726338074_66fa69::annabrumann@t-online.de",
+      "email": "annabrumann@t-online.de",
+      "scanId": "lp_1798726338074_66fa69",
+      "chunkIndex": 7,
+      "scans": [
+        {
+          "requestId": "lp_1798726338074_66fa69",
+          "chunkIndex": 7
+        }
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "maxAttempts": 3,
+      "createdAt": "2026-12-31T14:13:06.965Z",
+      "updatedAt": "2026-12-31T14:13:06.965Z",
+      "scheduledFor": [
+        "2026-12-31T14:28:06.965Z",
+        "2026-12-31T20:13:06.965Z",
+        "2027-01-01T14:13:06.965Z"
+      ],
+      "nextAttemptAt": "2026-12-31T14:28:06.965Z",
+      "dispatchedAt": null,
+      "pendingBatchId": null,
+      "resolvedAt": null,
+      "resolvedVerdict": null,
+      "lastReason": "banner_554",
+      "history": []
+    },
+    {
+      "id": "lp_1798726338074_66fa69::janinabrandt@gmx.de",
+      "email": "janinabrandt@gmx.de",
+      "scanId": "lp_1798726338074_66fa69",
+      "chunkIndex": 7,
+      "scans": [
+        {
+          "requestId": "lp_1798726338074_66fa69",
+          "chunkIndex": 7
+        }
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "maxAttempts": 3,
+      "createdAt": "2026-12-31T14:13:06.965Z",
+      "updatedAt": "2026-12-31T14:13:06.965Z",
+      "scheduledFor": [
+        "2026-12-31T14:28:06.965Z",
+        "2026-12-31T20:13:06.965Z",
+        "2027-01-01T14:13:06.965Z"
+      ],
+      "nextAttemptAt": "2026-12-31T14:28:06.965Z",
+      "dispatchedAt": null,
+      "pendingBatchId": null,
+      "resolvedAt": null,
+      "resolvedVerdict": null,
+      "lastReason": "banner_554",
+      "history": []
+    },
+    {
+      "id": "lp_1798726338074_66fa69::frankkles21@gmx.de",
+      "email": "frankkles21@gmx.de",
+      "scanId": "lp_1798726338074_66fa69",
+      "chunkIndex": 7,
+      "scans": [
+        {
+          "requestId": "lp_1798726338074_66fa69",
+          "chunkIndex": 7
+        }
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "maxAttempts": 3,
+      "createdAt": "2026-12-31T14:13:06.965Z",
+      "updatedAt": "2026-12-31T14:13:06.965Z",
+      "scheduledFor": [
+        "2026-12-31T14:28:06.965Z",
+        "2026-12-31T20:13:06.965Z",
+        "2027-01-01T14:13:06.965Z"
+      ],
+      "nextAttemptAt": "2026-12-31T14:28:06.965Z",
+      "dispatchedAt": null,
+      "pendingBatchId": null,
+      "resolvedAt": null,
+      "resolvedVerdict": null,
+      "lastReason": "banner_554",
+      "history": []
+    },
+    {
+      "id": "lp_1798726338074_66fa69::amgbolmer@gmx.de",
+      "email": "amgbolmer@gmx.de",
+      "scanId": "lp_1798726338074_66fa69",
+      "chunkIndex": 7,
+      "scans": [
+        {
+          "requestId": "lp_1798726338074_66fa69",
+          "chunkIndex": 7
+        }
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "maxAttempts": 3,
+      "createdAt": "2026-12-31T14:13:06.965Z",
+      "updatedAt": "2026-12-31T14:13:06.965Z",
+      "scheduledFor": [
+        "2026-12-31T14:28:06.965Z",
+        "2026-12-31T20:13:06.965Z",
+        "2027-01-01T14:13:06.965Z"
+      ],
+      "nextAttemptAt": "2026-12-31T14:28:06.965Z",
+      "dispatchedAt": null,
+      "pendingBatchId": null,
+      "resolvedAt": null,
+      "resolvedVerdict": null,
+      "lastReason": "banner_554",
+      "history": []
+    },
+    {
+      "id": "lp_1798726338074_66fa69::didudis@gmx.de",
+      "email": "didudis@gmx.de",
+      "scanId": "lp_1798726338074_66fa69",
+      "chunkIndex": 7,
+      "scans": [
+        {
+          "requestId": "lp_1798726338074_66fa69",
+          "chunkIndex": 7
+        }
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "maxAttempts": 3,
+      "createdAt": "2026-12-31T14:13:06.965Z",
+      "updatedAt": "2026-12-31T14:13:06.965Z",
+      "scheduledFor": [
+        "2026-12-31T14:28:06.965Z",
+        "2026-12-31T20:13:06.965Z",
+        "2027-01-01T14:13:06.965Z"
+      ],
+      "nextAttemptAt": "2026-12-31T14:28:06.965Z",
+      "dispatchedAt": null,
+      "pendingBatchId": null,
+      "resolvedAt": null,
+      "resolvedVerdict": null,
+      "lastReason": "banner_554",
+      "history": []
+    },
+    {
+      "id": "lp_1798726338074_66fa69::hanns-friedrich@t-online.de",
+      "email": "hanns-friedrich@t-online.de",
+      "scanId": "lp_1798726338074_66fa69",
+      "chunkIndex": 7,
+      "scans": [
+        {
+          "requestId": "lp_1798726338074_66fa69",
+          "chunkIndex": 7
+        }
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "maxAttempts": 3,
+      "createdAt": "2026-12-31T14:13:06.965Z",
+      "updatedAt": "2026-12-31T14:13:06.965Z",
+      "scheduledFor": [
+        "2026-12-31T14:28:06.965Z",
+        "2026-12-31T20:13:06.965Z",
+        "2027-01-01T14:13:06.965Z"
+      ],
+      "nextAttemptAt": "2026-12-31T14:28:06.965Z",
+      "dispatchedAt": null,
+      "pendingBatchId": null,
+      "resolvedAt": null,
+      "resolvedVerdict": null,
+      "lastReason": "banner_554",
+      "history": []
+    },
+    {
+      "id": "lp_1798726338074_66fa69::helmut.toepfer@t-online.de",
+      "email": "helmut.toepfer@t-online.de",
+      "scanId": "lp_1798726338074_66fa69",
+      "chunkIndex": 7,
+      "scans": [
+        {
+          "requestId": "lp_1798726338074_66fa69",
+          "chunkIndex": 7
+        }
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "maxAttempts": 3,
+      "createdAt": "2026-12-31T14:13:06.965Z",
+      "updatedAt": "2026-12-31T14:13:06.965Z",
+      "scheduledFor": [
+        "2026-12-31T14:28:06.965Z",
+        "2026-12-31T20:13:06.965Z",
+        "2027-01-01T14:13:06.965Z"
+      ],
+      "nextAttemptAt": "2026-12-31T14:28:06.965Z",
+      "dispatchedAt": null,
+      "pendingBatchId": null,
+      "resolvedAt": null,
+      "resolvedVerdict": null,
+      "lastReason": "banner_554",
+      "history": []
+    },
+    {
+      "id": "lp_1798726338074_66fa69::knecko1@web.de",
+      "email": "knecko1@web.de",
+      "scanId": "lp_1798726338074_66fa69",
+      "chunkIndex": 7,
+      "scans": [
+        {
+          "requestId": "lp_1798726338074_66fa69",
+          "chunkIndex": 7
+        }
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "maxAttempts": 3,
+      "createdAt": "2026-12-31T14:13:06.965Z",
+      "updatedAt": "2026-12-31T14:13:06.965Z",
+      "scheduledFor": [
+        "2026-12-31T14:28:06.965Z",
+        "2026-12-31T20:13:06.965Z",
+        "2027-01-01T14:13:06.965Z"
+      ],
+      "nextAttemptAt": "2026-12-31T14:28:06.965Z",
+      "dispatchedAt": null,
+      "pendingBatchId": null,
+      "resolvedAt": null,
+      "resolvedVerdict": null,
+      "lastReason": "banner_554",
+      "history": []
+    },
+    {
+      "id": "lp_1798726338074_66fa69::markus-ibach@t-online.de",
+      "email": "markus-ibach@t-online.de",
+      "scanId": "lp_1798726338074_66fa69",
+      "chunkIndex": 7,
+      "scans": [
+        {
+          "requestId": "lp_1798726338074_66fa69",
+          "chunkIndex": 7
+        }
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "maxAttempts": 3,
+      "createdAt": "2026-12-31T14:13:06.965Z",
+      "updatedAt": "2026-12-31T14:13:06.965Z",
+      "scheduledFor": [
+        "2026-12-31T14:28:06.965Z",
+        "2026-12-31T20:13:06.965Z",
+        "2027-01-01T14:13:06.965Z"
+      ],
+      "nextAttemptAt": "2026-12-31T14:28:06.965Z",
+      "dispatchedAt": null,
+      "pendingBatchId": null,
+      "resolvedAt": null,
+      "resolvedVerdict": null,
+      "lastReason": "banner_554",
+      "history": []
+    },
+    {
+      "id": "lp_1798726338074_66fa69::lea.roeder@gmx.de",
+      "email": "lea.roeder@gmx.de",
+      "scanId": "lp_1798726338074_66fa69",
+      "chunkIndex": 7,
+      "scans": [
+        {
+          "requestId": "lp_1798726338074_66fa69",
+          "chunkIndex": 7
+        }
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "maxAttempts": 3,
+      "createdAt": "2026-12-31T14:13:06.965Z",
+      "updatedAt": "2026-12-31T14:13:06.965Z",
+      "scheduledFor": [
+        "2026-12-31T14:28:06.965Z",
+        "2026-12-31T20:13:06.965Z",
+        "2027-01-01T14:13:06.965Z"
+      ],
+      "nextAttemptAt": "2026-12-31T14:28:06.965Z",
+      "dispatchedAt": null,
+      "pendingBatchId": null,
+      "resolvedAt": null,
+      "resolvedVerdict": null,
+      "lastReason": "banner_554",
+      "history": []
+    },
+    {
+      "id": "lp_1798726338074_66fa69::thomas.graeb@t-online.de",
+      "email": "thomas.graeb@t-online.de",
+      "scanId": "lp_1798726338074_66fa69",
+      "chunkIndex": 7,
+      "scans": [
+        {
+          "requestId": "lp_1798726338074_66fa69",
+          "chunkIndex": 7
+        }
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "maxAttempts": 3,
+      "createdAt": "2026-12-31T14:13:06.965Z",
+      "updatedAt": "2026-12-31T14:13:06.965Z",
+      "scheduledFor": [
+        "2026-12-31T14:28:06.965Z",
+        "2026-12-31T20:13:06.965Z",
+        "2027-01-01T14:13:06.965Z"
+      ],
+      "nextAttemptAt": "2026-12-31T14:28:06.965Z",
+      "dispatchedAt": null,
+      "pendingBatchId": null,
+      "resolvedAt": null,
+      "resolvedVerdict": null,
+      "lastReason": "banner_554",
+      "history": []
+    },
+    {
+      "id": "lp_1798726338074_66fa69::lutz-silke.boeller@t-online.de",
+      "email": "lutz-silke.boeller@t-online.de",
+      "scanId": "lp_1798726338074_66fa69",
+      "chunkIndex": 7,
+      "scans": [
+        {
+          "requestId": "lp_1798726338074_66fa69",
+          "chunkIndex": 7
+        }
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "maxAttempts": 3,
+      "createdAt": "2026-12-31T14:13:06.965Z",
+      "updatedAt": "2026-12-31T14:13:06.965Z",
+      "scheduledFor": [
+        "2026-12-31T14:28:06.965Z",
+        "2026-12-31T20:13:06.965Z",
+        "2027-01-01T14:13:06.965Z"
+      ],
+      "nextAttemptAt": "2026-12-31T14:28:06.965Z",
+      "dispatchedAt": null,
+      "pendingBatchId": null,
+      "resolvedAt": null,
+      "resolvedVerdict": null,
+      "lastReason": "banner_554",
+      "history": []
+    },
+    {
+      "id": "lp_1798726338074_66fa69::hoffmann.harold@t-online.de",
+      "email": "hoffmann.harold@t-online.de",
+      "scanId": "lp_1798726338074_66fa69",
+      "chunkIndex": 7,
+      "scans": [
+        {
+          "requestId": "lp_1798726338074_66fa69",
+          "chunkIndex": 7
+        }
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "maxAttempts": 3,
+      "createdAt": "2026-12-31T14:13:06.965Z",
+      "updatedAt": "2026-12-31T14:13:06.965Z",
+      "scheduledFor": [
+        "2026-12-31T14:28:06.965Z",
+        "2026-12-31T20:13:06.965Z",
+        "2027-01-01T14:13:06.965Z"
+      ],
+      "nextAttemptAt": "2026-12-31T14:28:06.965Z",
+      "dispatchedAt": null,
+      "pendingBatchId": null,
+      "resolvedAt": null,
+      "resolvedVerdict": null,
+      "lastReason": "banner_554",
+      "history": []
+    },
+    {
+      "id": "lp_1798726338074_66fa69::franz.lintner@t-online.de",
+      "email": "franz.lintner@t-online.de",
+      "scanId": "lp_1798726338074_66fa69",
+      "chunkIndex": 7,
+      "scans": [
+        {
+          "requestId": "lp_1798726338074_66fa69",
+          "chunkIndex": 7
+        }
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "maxAttempts": 3,
+      "createdAt": "2026-12-31T14:13:06.965Z",
+      "updatedAt": "2026-12-31T14:13:06.965Z",
+      "scheduledFor": [
+        "2026-12-31T14:28:06.965Z",
+        "2026-12-31T20:13:06.965Z",
+        "2027-01-01T14:13:06.965Z"
+      ],
+      "nextAttemptAt": "2026-12-31T14:28:06.965Z",
+      "dispatchedAt": null,
+      "pendingBatchId": null,
+      "resolvedAt": null,
+      "resolvedVerdict": null,
+      "lastReason": "banner_554",
+      "history": []
+    },
+    {
+      "id": "lp_1798726338074_66fa69::marc1231996@web.de",
+      "email": "marc1231996@web.de",
+      "scanId": "lp_1798726338074_66fa69",
+      "chunkIndex": 7,
+      "scans": [
+        {
+          "requestId": "lp_1798726338074_66fa69",
+          "chunkIndex": 7
+        }
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "maxAttempts": 3,
+      "createdAt": "2026-12-31T14:13:06.965Z",
+      "updatedAt": "2026-12-31T14:13:06.965Z",
+      "scheduledFor": [
+        "2026-12-31T14:28:06.965Z",
+        "2026-12-31T20:13:06.965Z",
+        "2027-01-01T14:13:06.965Z"
+      ],
+      "nextAttemptAt": "2026-12-31T14:28:06.965Z",
+      "dispatchedAt": null,
+      "pendingBatchId": null,
+      "resolvedAt": null,
+      "resolvedVerdict": null,
+      "lastReason": "banner_554",
+      "history": []
+    },
+    {
+      "id": "lp_1798726338074_66fa69::markus.tiemann@t-online.de",
+      "email": "markus.tiemann@t-online.de",
+      "scanId": "lp_1798726338074_66fa69",
+      "chunkIndex": 7,
+      "scans": [
+        {
+          "requestId": "lp_1798726338074_66fa69",
+          "chunkIndex": 7
+        }
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "maxAttempts": 3,
+      "createdAt": "2026-12-31T14:13:06.965Z",
+      "updatedAt": "2026-12-31T14:13:06.965Z",
+      "scheduledFor": [
+        "2026-12-31T14:28:06.965Z",
+        "2026-12-31T20:13:06.965Z",
+        "2027-01-01T14:13:06.965Z"
+      ],
+      "nextAttemptAt": "2026-12-31T14:28:06.965Z",
+      "dispatchedAt": null,
+      "pendingBatchId": null,
+      "resolvedAt": null,
+      "resolvedVerdict": null,
+      "lastReason": "banner_554",
+      "history": []
+    },
+    {
+      "id": "lp_1798726338074_66fa69::jess12984@t-online.de",
+      "email": "jess12984@t-online.de",
+      "scanId": "lp_1798726338074_66fa69",
+      "chunkIndex": 7,
+      "scans": [
+        {
+          "requestId": "lp_1798726338074_66fa69",
+          "chunkIndex": 7
+        }
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "maxAttempts": 3,
+      "createdAt": "2026-12-31T14:13:06.965Z",
+      "updatedAt": "2026-12-31T14:13:06.965Z",
+      "scheduledFor": [
+        "2026-12-31T14:28:06.965Z",
+        "2026-12-31T20:13:06.965Z",
+        "2027-01-01T14:13:06.965Z"
+      ],
+      "nextAttemptAt": "2026-12-31T14:28:06.965Z",
+      "dispatchedAt": null,
+      "pendingBatchId": null,
+      "resolvedAt": null,
+      "resolvedVerdict": null,
+      "lastReason": "banner_554",
+      "history": []
+    },
+    {
+      "id": "lp_1798726338074_66fa69::herbert.ludewig@t-online.de",
+      "email": "herbert.ludewig@t-online.de",
+      "scanId": "lp_1798726338074_66fa69",
+      "chunkIndex": 7,
+      "scans": [
+        {
+          "requestId": "lp_1798726338074_66fa69",
+          "chunkIndex": 7
+        }
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "maxAttempts": 3,
+      "createdAt": "2026-12-31T14:13:06.965Z",
+      "updatedAt": "2026-12-31T14:13:06.965Z",
+      "scheduledFor": [
+        "2026-12-31T14:28:06.965Z",
+        "2026-12-31T20:13:06.965Z",
+        "2027-01-01T14:13:06.965Z"
+      ],
+      "nextAttemptAt": "2026-12-31T14:28:06.965Z",
+      "dispatchedAt": null,
+      "pendingBatchId": null,
+      "resolvedAt": null,
+      "resolvedVerdict": null,
+      "lastReason": "banner_554",
+      "history": []
+    },
+    {
+      "id": "lp_1798726338074_66fa69::biker99@t-online.de",
+      "email": "biker99@t-online.de",
+      "scanId": "lp_1798726338074_66fa69",
+      "chunkIndex": 7,
+      "scans": [
+        {
+          "requestId": "lp_1798726338074_66fa69",
+          "chunkIndex": 7
+        }
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "maxAttempts": 3,
+      "createdAt": "2026-12-31T14:13:06.965Z",
+      "updatedAt": "2026-12-31T14:13:06.965Z",
+      "scheduledFor": [
+        "2026-12-31T14:28:06.965Z",
+        "2026-12-31T20:13:06.965Z",
+        "2027-01-01T14:13:06.965Z"
+      ],
+      "nextAttemptAt": "2026-12-31T14:28:06.965Z",
+      "dispatchedAt": null,
+      "pendingBatchId": null,
+      "resolvedAt": null,
+      "resolvedVerdict": null,
+      "lastReason": "banner_554",
+      "history": []
+    },
+    {
+      "id": "lp_1798726338074_66fa69::kolibri776@gmx.de",
+      "email": "kolibri776@gmx.de",
+      "scanId": "lp_1798726338074_66fa69",
+      "chunkIndex": 7,
+      "scans": [
+        {
+          "requestId": "lp_1798726338074_66fa69",
+          "chunkIndex": 7
+        }
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "maxAttempts": 3,
+      "createdAt": "2026-12-31T14:13:06.965Z",
+      "updatedAt": "2026-12-31T14:13:06.965Z",
+      "scheduledFor": [
+        "2026-12-31T14:28:06.965Z",
+        "2026-12-31T20:13:06.965Z",
+        "2027-01-01T14:13:06.965Z"
+      ],
+      "nextAttemptAt": "2026-12-31T14:28:06.965Z",
+      "dispatchedAt": null,
+      "pendingBatchId": null,
+      "resolvedAt": null,
+      "resolvedVerdict": null,
+      "lastReason": "banner_554",
+      "history": []
+    },
+    {
+      "id": "lp_1798726338074_66fa69::gerd-d.schumann@t-online.de",
+      "email": "gerd-d.schumann@t-online.de",
+      "scanId": "lp_1798726338074_66fa69",
+      "chunkIndex": 7,
+      "scans": [
+        {
+          "requestId": "lp_1798726338074_66fa69",
+          "chunkIndex": 7
+        }
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "maxAttempts": 3,
+      "createdAt": "2026-12-31T14:13:06.965Z",
+      "updatedAt": "2026-12-31T14:13:06.965Z",
+      "scheduledFor": [
+        "2026-12-31T14:28:06.965Z",
+        "2026-12-31T20:13:06.965Z",
+        "2027-01-01T14:13:06.965Z"
+      ],
+      "nextAttemptAt": "2026-12-31T14:28:06.965Z",
+      "dispatchedAt": null,
+      "pendingBatchId": null,
+      "resolvedAt": null,
+      "resolvedVerdict": null,
+      "lastReason": "banner_554",
+      "history": []
+    },
+    {
+      "id": "lp_1798726338074_66fa69::olav-doehring@t-online.de",
+      "email": "olav-doehring@t-online.de",
+      "scanId": "lp_1798726338074_66fa69",
+      "chunkIndex": 7,
+      "scans": [
+        {
+          "requestId": "lp_1798726338074_66fa69",
+          "chunkIndex": 7
+        }
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "maxAttempts": 3,
+      "createdAt": "2026-12-31T14:13:06.965Z",
+      "updatedAt": "2026-12-31T14:13:06.965Z",
+      "scheduledFor": [
+        "2026-12-31T14:28:06.965Z",
+        "2026-12-31T20:13:06.965Z",
+        "2027-01-01T14:13:06.965Z"
+      ],
+      "nextAttemptAt": "2026-12-31T14:28:06.965Z",
+      "dispatchedAt": null,
+      "pendingBatchId": null,
+      "resolvedAt": null,
+      "resolvedVerdict": null,
+      "lastReason": "banner_554",
+      "history": []
+    },
+    {
+      "id": "lp_1798726338074_66fa69::spangenberg-g@t-online.de",
+      "email": "spangenberg-g@t-online.de",
+      "scanId": "lp_1798726338074_66fa69",
+      "chunkIndex": 7,
+      "scans": [
+        {
+          "requestId": "lp_1798726338074_66fa69",
+          "chunkIndex": 7
+        }
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "maxAttempts": 3,
+      "createdAt": "2026-12-31T14:13:06.965Z",
+      "updatedAt": "2026-12-31T14:13:06.965Z",
+      "scheduledFor": [
+        "2026-12-31T14:28:06.965Z",
+        "2026-12-31T20:13:06.965Z",
+        "2027-01-01T14:13:06.965Z"
+      ],
+      "nextAttemptAt": "2026-12-31T14:28:06.965Z",
       "dispatchedAt": null,
       "pendingBatchId": null,
       "resolvedAt": null,
