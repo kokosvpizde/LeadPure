@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T13:57:55.074Z",
+  "updatedAt": "2026-12-31T13:58:00.243Z",
   "items": [
     {
       "id": "lp_1798725450943_55d760::dylanmckenzie@hotmail.co.uk",
@@ -145,6 +145,93 @@
       "resolvedAt": null,
       "resolvedVerdict": null,
       "lastReason": "250 2.1.5 Recipient OK",
+      "history": []
+    },
+    {
+      "id": "lp_1798725450943_55d760::aurelie@outlook.fr",
+      "email": "aurelie@outlook.fr",
+      "scanId": "lp_1798725450943_55d760",
+      "chunkIndex": 0,
+      "scans": [
+        {
+          "requestId": "lp_1798725450943_55d760",
+          "chunkIndex": 0
+        }
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "maxAttempts": 3,
+      "createdAt": "2026-12-31T13:58:00.243Z",
+      "updatedAt": "2026-12-31T13:58:00.243Z",
+      "scheduledFor": [
+        "2026-12-31T14:13:00.243Z",
+        "2026-12-31T19:58:00.243Z",
+        "2027-01-01T13:58:00.243Z"
+      ],
+      "nextAttemptAt": "2026-12-31T14:13:00.243Z",
+      "dispatchedAt": null,
+      "pendingBatchId": null,
+      "resolvedAt": null,
+      "resolvedVerdict": null,
+      "lastReason": "250 2.1.5 Recipient OK",
+      "history": []
+    },
+    {
+      "id": "lp_1798725450943_55d760::canerhelgarhew@outlook.com",
+      "email": "canerhelgarhew@outlook.com",
+      "scanId": "lp_1798725450943_55d760",
+      "chunkIndex": 0,
+      "scans": [
+        {
+          "requestId": "lp_1798725450943_55d760",
+          "chunkIndex": 0
+        }
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "maxAttempts": 3,
+      "createdAt": "2026-12-31T13:58:00.243Z",
+      "updatedAt": "2026-12-31T13:58:00.243Z",
+      "scheduledFor": [
+        "2026-12-31T14:13:00.243Z",
+        "2026-12-31T19:58:00.243Z",
+        "2027-01-01T13:58:00.243Z"
+      ],
+      "nextAttemptAt": "2026-12-31T14:13:00.243Z",
+      "dispatchedAt": null,
+      "pendingBatchId": null,
+      "resolvedAt": null,
+      "resolvedVerdict": null,
+      "lastReason": "250 2.1.5 Recipient OK",
+      "history": []
+    },
+    {
+      "id": "lp_1798725450943_55d760::cikjlq@aol.com",
+      "email": "cikjlq@aol.com",
+      "scanId": "lp_1798725450943_55d760",
+      "chunkIndex": 0,
+      "scans": [
+        {
+          "requestId": "lp_1798725450943_55d760",
+          "chunkIndex": 0
+        }
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "maxAttempts": 3,
+      "createdAt": "2026-12-31T13:58:00.243Z",
+      "updatedAt": "2026-12-31T13:58:00.243Z",
+      "scheduledFor": [
+        "2026-12-31T14:13:00.243Z",
+        "2026-12-31T19:58:00.243Z",
+        "2027-01-01T13:58:00.243Z"
+      ],
+      "nextAttemptAt": "2026-12-31T14:13:00.243Z",
+      "dispatchedAt": null,
+      "pendingBatchId": null,
+      "resolvedAt": null,
+      "resolvedVerdict": null,
+      "lastReason": "mailfrom_550",
       "history": []
     }
   ]
