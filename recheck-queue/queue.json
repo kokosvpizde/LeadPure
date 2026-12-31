@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T13:58:00.243Z",
+  "updatedAt": "2026-12-31T13:58:07.020Z",
   "items": [
     {
       "id": "lp_1798725450943_55d760::dylanmckenzie@hotmail.co.uk",
@@ -232,6 +232,151 @@
       "resolvedAt": null,
       "resolvedVerdict": null,
       "lastReason": "mailfrom_550",
+      "history": []
+    },
+    {
+      "id": "lp_1798725450943_55d760::volker_arp@yahoo.de",
+      "email": "volker_arp@yahoo.de",
+      "scanId": "lp_1798725450943_55d760",
+      "chunkIndex": 2,
+      "scans": [
+        {
+          "requestId": "lp_1798725450943_55d760",
+          "chunkIndex": 2
+        }
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "maxAttempts": 3,
+      "createdAt": "2026-12-31T13:58:07.020Z",
+      "updatedAt": "2026-12-31T13:58:07.020Z",
+      "scheduledFor": [
+        "2026-12-31T14:13:07.020Z",
+        "2026-12-31T19:58:07.020Z",
+        "2027-01-01T13:58:07.020Z"
+      ],
+      "nextAttemptAt": "2026-12-31T14:13:07.020Z",
+      "dispatchedAt": null,
+      "pendingBatchId": null,
+      "resolvedAt": null,
+      "resolvedVerdict": null,
+      "lastReason": "mailfrom_550",
+      "history": []
+    },
+    {
+      "id": "lp_1798725450943_55d760::willa2k@att.net",
+      "email": "willa2k@att.net",
+      "scanId": "lp_1798725450943_55d760",
+      "chunkIndex": 2,
+      "scans": [
+        {
+          "requestId": "lp_1798725450943_55d760",
+          "chunkIndex": 2
+        }
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "maxAttempts": 3,
+      "createdAt": "2026-12-31T13:58:07.020Z",
+      "updatedAt": "2026-12-31T13:58:07.020Z",
+      "scheduledFor": [
+        "2026-12-31T14:13:07.020Z",
+        "2026-12-31T19:58:07.020Z",
+        "2027-01-01T13:58:07.020Z"
+      ],
+      "nextAttemptAt": "2026-12-31T14:13:07.020Z",
+      "dispatchedAt": null,
+      "pendingBatchId": null,
+      "resolvedAt": null,
+      "resolvedVerdict": null,
+      "lastReason": "mailfrom_550",
+      "history": []
+    },
+    {
+      "id": "lp_1798725450943_55d760::william18_96@hotmail.com",
+      "email": "william18_96@hotmail.com",
+      "scanId": "lp_1798725450943_55d760",
+      "chunkIndex": 2,
+      "scans": [
+        {
+          "requestId": "lp_1798725450943_55d760",
+          "chunkIndex": 2
+        }
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "maxAttempts": 3,
+      "createdAt": "2026-12-31T13:58:07.020Z",
+      "updatedAt": "2026-12-31T13:58:07.020Z",
+      "scheduledFor": [
+        "2026-12-31T14:13:07.020Z",
+        "2026-12-31T19:58:07.020Z",
+        "2027-01-01T13:58:07.020Z"
+      ],
+      "nextAttemptAt": "2026-12-31T14:13:07.020Z",
+      "dispatchedAt": null,
+      "pendingBatchId": null,
+      "resolvedAt": null,
+      "resolvedVerdict": null,
+      "lastReason": "250 2.1.5 Recipient OK",
+      "history": []
+    },
+    {
+      "id": "lp_1798725450943_55d760::amend.mail@mnet-online.de",
+      "email": "amend.mail@mnet-online.de",
+      "scanId": "lp_1798725450943_55d760",
+      "chunkIndex": 2,
+      "scans": [
+        {
+          "requestId": "lp_1798725450943_55d760",
+          "chunkIndex": 2
+        }
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "maxAttempts": 3,
+      "createdAt": "2026-12-31T13:58:07.020Z",
+      "updatedAt": "2026-12-31T13:58:07.020Z",
+      "scheduledFor": [
+        "2026-12-31T14:13:07.020Z",
+        "2026-12-31T19:58:07.020Z",
+        "2027-01-01T13:58:07.020Z"
+      ],
+      "nextAttemptAt": "2026-12-31T14:13:07.020Z",
+      "dispatchedAt": null,
+      "pendingBatchId": null,
+      "resolvedAt": null,
+      "resolvedVerdict": null,
+      "lastReason": "banner_554",
+      "history": []
+    },
+    {
+      "id": "lp_1798725450943_55d760::berivanyazgan@hotmail.de",
+      "email": "berivanyazgan@hotmail.de",
+      "scanId": "lp_1798725450943_55d760",
+      "chunkIndex": 2,
+      "scans": [
+        {
+          "requestId": "lp_1798725450943_55d760",
+          "chunkIndex": 2
+        }
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "maxAttempts": 3,
+      "createdAt": "2026-12-31T13:58:07.020Z",
+      "updatedAt": "2026-12-31T13:58:07.020Z",
+      "scheduledFor": [
+        "2026-12-31T14:13:07.020Z",
+        "2026-12-31T19:58:07.020Z",
+        "2027-01-01T13:58:07.020Z"
+      ],
+      "nextAttemptAt": "2026-12-31T14:13:07.020Z",
+      "dispatchedAt": null,
+      "pendingBatchId": null,
+      "resolvedAt": null,
+      "resolvedVerdict": null,
+      "lastReason": "250 2.1.5 Recipient OK",
       "history": []
     }
   ]
