@@ -1,0 +1,1490 @@
+[
+  {
+    "input": "claudia.tramert@gmx.de",
+    "is_reachable": "unknown",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mx00.emig.gmx.net",
+        "mx01.emig.gmx.net"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": false,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "claudia.tramert@gmx.de",
+      "domain": "gmx.de",
+      "is_valid_syntax": true,
+      "username": "claudia.tramert"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "554 For explanation visit https://postmaster.gmx.net/en/case?c=r0602&i=ip&v=52.161.180.154&r=1MTgkX-1xtM500rlt-00Ys4K",
+      "connect_error": "banner_554"
+    }
+  },
+  {
+    "input": "johannesscheiner@t-online.de",
+    "is_reachable": "unknown",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mx03.t-online.de",
+        "mx00.t-online.de",
+        "mx01.t-online.de",
+        "mx02.t-online.de"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": false,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "johannesscheiner@t-online.de",
+      "domain": "t-online.de",
+      "is_valid_syntax": true,
+      "username": "johannesscheiner"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "554 IP=52.161.180.154 - Dialup/transient IP not allowed. Use a mailgateway or contact toda@rx.t-online.de if obsolete. (DIAL)",
+      "connect_error": "banner_554"
+    }
+  },
+  {
+    "input": "s-klindworth@t-online.de",
+    "is_reachable": "unknown",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mx03.t-online.de",
+        "mx00.t-online.de",
+        "mx01.t-online.de",
+        "mx02.t-online.de"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": false,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "s-klindworth@t-online.de",
+      "domain": "t-online.de",
+      "is_valid_syntax": true,
+      "username": "s-klindworth"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "554 IP=52.161.180.154 - Dialup/transient IP not allowed. Use a mailgateway or contact toda@rx.t-online.de if obsolete. (DIAL)",
+      "connect_error": "banner_554"
+    }
+  },
+  {
+    "input": "jenora007@web.de",
+    "is_reachable": "unknown",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mx-ha02.web.de",
+        "mx-ha03.web.de"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": false,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "jenora007@web.de",
+      "domain": "web.de",
+      "is_valid_syntax": true,
+      "username": "jenora007"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "554 For explanation visit https://postmaster.web.de/en/case?c=r0602&i=ip&v=52.161.180.154&r=1MfrvZ-1yGhus0v2v-00cv2A",
+      "connect_error": "banner_554"
+    }
+  },
+  {
+    "input": "marion.hoener@t-online.de",
+    "is_reachable": "unknown",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mx03.t-online.de",
+        "mx00.t-online.de",
+        "mx01.t-online.de",
+        "mx02.t-online.de"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": false,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "marion.hoener@t-online.de",
+      "domain": "t-online.de",
+      "is_valid_syntax": true,
+      "username": "marion.hoener"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "554 IP=52.161.180.154 - Dialup/transient IP not allowed. Use a mailgateway or contact toda@rx.t-online.de if obsolete. (DIAL)",
+      "connect_error": "banner_554"
+    }
+  },
+  {
+    "input": "erik.brammer@t-online.de",
+    "is_reachable": "unknown",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mx03.t-online.de",
+        "mx00.t-online.de",
+        "mx01.t-online.de",
+        "mx02.t-online.de"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": false,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "erik.brammer@t-online.de",
+      "domain": "t-online.de",
+      "is_valid_syntax": true,
+      "username": "erik.brammer"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "554 IP=52.161.180.154 - Dialup/transient IP not allowed. Use a mailgateway or contact toda@rx.t-online.de if obsolete. (DIAL)",
+      "connect_error": "banner_554"
+    }
+  },
+  {
+    "input": "sekullarolf@t-online.de",
+    "is_reachable": "unknown",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mx03.t-online.de",
+        "mx00.t-online.de",
+        "mx01.t-online.de",
+        "mx02.t-online.de"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": false,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "sekullarolf@t-online.de",
+      "domain": "t-online.de",
+      "is_valid_syntax": true,
+      "username": "sekullarolf"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "554 IP=52.161.180.154 - Dialup/transient IP not allowed. Use a mailgateway or contact toda@rx.t-online.de if obsolete. (DIAL)",
+      "connect_error": "banner_554"
+    }
+  },
+  {
+    "input": "sklabek@web.de",
+    "is_reachable": "unknown",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mx-ha02.web.de",
+        "mx-ha03.web.de"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": false,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "sklabek@web.de",
+      "domain": "web.de",
+      "is_valid_syntax": true,
+      "username": "sklabek"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "554 For explanation visit https://postmaster.web.de/en/case?c=r0602&i=ip&v=52.161.180.154&r=1MMZ5H-1xzQc80x9j-00MtnM",
+      "connect_error": "banner_554"
+    }
+  },
+  {
+    "input": "karlheinz.thien@t-online.de",
+    "is_reachable": "unknown",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mx03.t-online.de",
+        "mx00.t-online.de",
+        "mx01.t-online.de",
+        "mx02.t-online.de"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": false,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "karlheinz.thien@t-online.de",
+      "domain": "t-online.de",
+      "is_valid_syntax": true,
+      "username": "karlheinz.thien"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "554 IP=52.161.180.154 - Dialup/transient IP not allowed. Use a mailgateway or contact toda@rx.t-online.de if obsolete. (DIAL)",
+      "connect_error": "banner_554"
+    }
+  },
+  {
+    "input": "diering-mail@t-online.de",
+    "is_reachable": "unknown",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mx03.t-online.de",
+        "mx00.t-online.de",
+        "mx01.t-online.de",
+        "mx02.t-online.de"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": false,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "diering-mail@t-online.de",
+      "domain": "t-online.de",
+      "is_valid_syntax": true,
+      "username": "diering-mail"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "554 IP=52.161.180.154 - Dialup/transient IP not allowed. Use a mailgateway or contact toda@rx.t-online.de if obsolete. (DIAL)",
+      "connect_error": "banner_554"
+    }
+  },
+  {
+    "input": "mike.hansen.1984@gmx.de",
+    "is_reachable": "unknown",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mx00.emig.gmx.net",
+        "mx01.emig.gmx.net"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": false,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "mike.hansen.1984@gmx.de",
+      "domain": "gmx.de",
+      "is_valid_syntax": true,
+      "username": "mike.hansen.1984"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "554 For explanation visit https://postmaster.gmx.net/en/case?c=r0602&i=ip&v=52.161.180.154&r=1MqHiF-1y574i0tWN-00i6Gt",
+      "connect_error": "banner_554"
+    }
+  },
+  {
+    "input": "felizias58@gmx.de",
+    "is_reachable": "unknown",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mx00.emig.gmx.net",
+        "mx01.emig.gmx.net"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": false,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "felizias58@gmx.de",
+      "domain": "gmx.de",
+      "is_valid_syntax": true,
+      "username": "felizias58"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "554 For explanation visit https://postmaster.gmx.net/en/case?c=r0602&i=ip&v=52.161.180.154&r=1Mr7GA-1y3kAH26Vi-00jTQ0",
+      "connect_error": "banner_554"
+    }
+  },
+  {
+    "input": "behic18@web.de",
+    "is_reachable": "unknown",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mx-ha02.web.de",
+        "mx-ha03.web.de"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": false,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "behic18@web.de",
+      "domain": "web.de",
+      "is_valid_syntax": true,
+      "username": "behic18"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "554 For explanation visit https://postmaster.web.de/en/case?c=r0602&i=ip&v=52.161.180.154&r=1N0Hgp-1yUNie3DJX-00rrPl",
+      "connect_error": "banner_554"
+    }
+  },
+  {
+    "input": "silvia.einsiedler@web.de",
+    "is_reachable": "unknown",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mx-ha02.web.de",
+        "mx-ha03.web.de"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": false,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "silvia.einsiedler@web.de",
+      "domain": "web.de",
+      "is_valid_syntax": true,
+      "username": "silvia.einsiedler"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "554 For explanation visit https://postmaster.web.de/en/case?c=r0602&i=ip&v=52.161.180.154&r=1MmRgj-1yA31G3Dph-00nx4n",
+      "connect_error": "banner_554"
+    }
+  },
+  {
+    "input": "moellermaik@t-online.de",
+    "is_reachable": "unknown",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mx03.t-online.de",
+        "mx00.t-online.de",
+        "mx01.t-online.de",
+        "mx02.t-online.de"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": false,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "moellermaik@t-online.de",
+      "domain": "t-online.de",
+      "is_valid_syntax": true,
+      "username": "moellermaik"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "554 IP=52.161.180.154 - Dialup/transient IP not allowed. Use a mailgateway or contact toda@rx.t-online.de if obsolete. (DIAL)",
+      "connect_error": "banner_554"
+    }
+  },
+  {
+    "input": "bianca.dreimertz@gmx.de",
+    "is_reachable": "unknown",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mx00.emig.gmx.net",
+        "mx01.emig.gmx.net"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": false,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "bianca.dreimertz@gmx.de",
+      "domain": "gmx.de",
+      "is_valid_syntax": true,
+      "username": "bianca.dreimertz"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "554 For explanation visit https://postmaster.gmx.net/en/case?c=r0602&i=ip&v=52.161.180.154&r=1MPr0l-1xw8pU3DXv-00HnXV",
+      "connect_error": "banner_554"
+    }
+  },
+  {
+    "input": "stefan.thoene@online.de",
+    "is_reachable": "unknown",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mx01.emig.kundenserver.de",
+        "mx00.emig.kundenserver.de"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": false,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "stefan.thoene@online.de",
+      "domain": "online.de",
+      "is_valid_syntax": true,
+      "username": "stefan.thoene"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "554 For explanation visit https://postmaster.1und1.de/en/case?c=r0602&i=ip&v=52.161.180.154&r=1N9Jpc-1yLpHM3twa-00zl5B",
+      "connect_error": "banner_554"
+    }
+  },
+  {
+    "input": "kai.giesin@gmx.de",
+    "is_reachable": "unknown",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mx00.emig.gmx.net",
+        "mx01.emig.gmx.net"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": false,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "kai.giesin@gmx.de",
+      "domain": "gmx.de",
+      "is_valid_syntax": true,
+      "username": "kai.giesin"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "554 For explanation visit https://postmaster.gmx.net/en/case?c=r0602&i=ip&v=52.161.180.154&r=1N5TDG-1yOZtu1DBa-0124xl",
+      "connect_error": "banner_554"
+    }
+  },
+  {
+    "input": "franz.schrott@t-online.de",
+    "is_reachable": "unknown",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mx03.t-online.de",
+        "mx00.t-online.de",
+        "mx01.t-online.de",
+        "mx02.t-online.de"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": false,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "franz.schrott@t-online.de",
+      "domain": "t-online.de",
+      "is_valid_syntax": true,
+      "username": "franz.schrott"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "554 IP=52.161.180.154 - Dialup/transient IP not allowed. Use a mailgateway or contact toda@rx.t-online.de if obsolete. (DIAL)",
+      "connect_error": "banner_554"
+    }
+  },
+  {
+    "input": "ekagerer@gmx.at",
+    "is_reachable": "unknown",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mx00.emig.gmx.net",
+        "mx01.emig.gmx.net"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": false,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "ekagerer@gmx.at",
+      "domain": "gmx.at",
+      "is_valid_syntax": true,
+      "username": "ekagerer"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "554 For explanation visit https://postmaster.gmx.net/en/case?c=r0602&i=ip&v=52.161.180.154&r=1MBSmF-1xbGxn2TNv-00GicE",
+      "connect_error": "banner_554"
+    }
+  },
+  {
+    "input": "joseurbano@mail.de",
+    "is_reachable": "invalid",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mx02.mail.de",
+        "mx01.mail.de"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": false,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "joseurbano@mail.de",
+      "domain": "mail.de",
+      "is_valid_syntax": true,
+      "username": "joseurbano"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "550 Recipient does not exist",
+      "rcpt_kind": "user_unknown",
+      "confirm_reply": "550 Recipient does not exist",
+      "rcpt_code": 550,
+      "confirmed_two_identities": true,
+      "invalid_kind": "user_unknown"
+    }
+  },
+  {
+    "input": "ninalengers@t-online.de",
+    "is_reachable": "unknown",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mx03.t-online.de",
+        "mx00.t-online.de",
+        "mx01.t-online.de",
+        "mx02.t-online.de"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": false,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "ninalengers@t-online.de",
+      "domain": "t-online.de",
+      "is_valid_syntax": true,
+      "username": "ninalengers"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "554 IP=52.161.180.154 - Dialup/transient IP not allowed. Use a mailgateway or contact toda@rx.t-online.de if obsolete. (DIAL)",
+      "connect_error": "banner_554"
+    }
+  },
+  {
+    "input": "jutta.kalmbach@gmx.de",
+    "is_reachable": "unknown",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mx00.emig.gmx.net",
+        "mx01.emig.gmx.net"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": false,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "jutta.kalmbach@gmx.de",
+      "domain": "gmx.de",
+      "is_valid_syntax": true,
+      "username": "jutta.kalmbach"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "554 For explanation visit https://postmaster.gmx.net/en/case?c=r0602&i=ip&v=52.161.180.154&r=1M9Hvr-1xdW141uLf-001JK5",
+      "connect_error": "banner_554"
+    }
+  },
+  {
+    "input": "juretogacic@gmx.de",
+    "is_reachable": "unknown",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mx00.emig.gmx.net",
+        "mx01.emig.gmx.net"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": false,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "juretogacic@gmx.de",
+      "domain": "gmx.de",
+      "is_valid_syntax": true,
+      "username": "juretogacic"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "554 For explanation visit https://postmaster.gmx.net/en/case?c=r0602&i=ip&v=52.161.180.154&r=1MPIRh-1xxo3M45QT-00LdoF",
+      "connect_error": "banner_554"
+    }
+  },
+  {
+    "input": "bettina.weder@gmx.de",
+    "is_reachable": "unknown",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mx00.emig.gmx.net",
+        "mx01.emig.gmx.net"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": false,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "bettina.weder@gmx.de",
+      "domain": "gmx.de",
+      "is_valid_syntax": true,
+      "username": "bettina.weder"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "554 For explanation visit https://postmaster.gmx.net/en/case?c=r0602&i=ip&v=52.161.180.154&r=1MGx1n-1xVmG50Nmt-0090cj",
+      "connect_error": "banner_554"
+    }
+  },
+  {
+    "input": "sascha.borchert@t-online.de",
+    "is_reachable": "unknown",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mx03.t-online.de",
+        "mx00.t-online.de",
+        "mx01.t-online.de",
+        "mx02.t-online.de"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": false,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "sascha.borchert@t-online.de",
+      "domain": "t-online.de",
+      "is_valid_syntax": true,
+      "username": "sascha.borchert"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "554 IP=52.161.180.154 - Dialup/transient IP not allowed. Use a mailgateway or contact toda@rx.t-online.de if obsolete. (DIAL)",
+      "connect_error": "banner_554"
+    }
+  },
+  {
+    "input": "margret-ckv@t-online.de",
+    "is_reachable": "unknown",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mx03.t-online.de",
+        "mx00.t-online.de",
+        "mx01.t-online.de",
+        "mx02.t-online.de"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": false,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "margret-ckv@t-online.de",
+      "domain": "t-online.de",
+      "is_valid_syntax": true,
+      "username": "margret-ckv"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "554 IP=52.161.180.154 - Dialup/transient IP not allowed. Use a mailgateway or contact toda@rx.t-online.de if obsolete. (DIAL)",
+      "connect_error": "banner_554"
+    }
+  },
+  {
+    "input": "justynawisniewska84@wp.pl",
+    "is_reachable": "safe",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mx.wp.pl",
+        "mx5.wp.pl"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": true,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "justynawisniewska84@wp.pl",
+      "domain": "wp.pl",
+      "is_valid_syntax": true,
+      "username": "justynawisniewska84"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "250 ok",
+      "rcpt_kind": "accepted",
+      "control_same_session": true,
+      "control_reply": "550 \"lpchkm0v49vvwmybn9kck@wp.pl\": Podane konto nie istnieje / No mailbox here by that name (#5.1.1)"
+    }
+  },
+  {
+    "input": "fritz.tanner@t-online.de",
+    "is_reachable": "unknown",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mx03.t-online.de",
+        "mx00.t-online.de",
+        "mx01.t-online.de",
+        "mx02.t-online.de"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": false,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "fritz.tanner@t-online.de",
+      "domain": "t-online.de",
+      "is_valid_syntax": true,
+      "username": "fritz.tanner"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "554 IP=52.161.180.154 - Dialup/transient IP not allowed. Use a mailgateway or contact toda@rx.t-online.de if obsolete. (DIAL)",
+      "connect_error": "banner_554"
+    }
+  },
+  {
+    "input": "i.altinalan@gmx.de",
+    "is_reachable": "unknown",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mx00.emig.gmx.net",
+        "mx01.emig.gmx.net"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": false,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "i.altinalan@gmx.de",
+      "domain": "gmx.de",
+      "is_valid_syntax": true,
+      "username": "i.altinalan"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "554 For explanation visit https://postmaster.gmx.net/en/case?c=r0602&i=ip&v=52.161.180.154&r=1MDw5M-1xZLI22ZuO-00FIGj",
+      "connect_error": "banner_554"
+    }
+  },
+  {
+    "input": "dseehase@t-online.de",
+    "is_reachable": "unknown",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mx03.t-online.de",
+        "mx00.t-online.de",
+        "mx01.t-online.de",
+        "mx02.t-online.de"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": false,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "dseehase@t-online.de",
+      "domain": "t-online.de",
+      "is_valid_syntax": true,
+      "username": "dseehase"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "554 IP=52.161.180.154 - Dialup/transient IP not allowed. Use a mailgateway or contact toda@rx.t-online.de if obsolete. (DIAL)",
+      "connect_error": "banner_554"
+    }
+  },
+  {
+    "input": "schulz.wiesenau@t-online.de",
+    "is_reachable": "unknown",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mx03.t-online.de",
+        "mx00.t-online.de",
+        "mx01.t-online.de",
+        "mx02.t-online.de"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": false,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "schulz.wiesenau@t-online.de",
+      "domain": "t-online.de",
+      "is_valid_syntax": true,
+      "username": "schulz.wiesenau"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "554 IP=52.161.180.154 - Dialup/transient IP not allowed. Use a mailgateway or contact toda@rx.t-online.de if obsolete. (DIAL)",
+      "connect_error": "banner_554"
+    }
+  },
+  {
+    "input": "kai_krueger73@gmx.de",
+    "is_reachable": "unknown",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mx00.emig.gmx.net",
+        "mx01.emig.gmx.net"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": false,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "kai_krueger73@gmx.de",
+      "domain": "gmx.de",
+      "is_valid_syntax": true,
+      "username": "kai_krueger73"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "554 For explanation visit https://postmaster.gmx.net/en/case?c=r0602&i=ip&v=52.161.180.154&r=1MAMNf-1xcMtR3e2d-00FdEV",
+      "connect_error": "banner_554"
+    }
+  },
+  {
+    "input": "thomas.pitone@t-online.de",
+    "is_reachable": "unknown",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mx03.t-online.de",
+        "mx00.t-online.de",
+        "mx01.t-online.de",
+        "mx02.t-online.de"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": false,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "thomas.pitone@t-online.de",
+      "domain": "t-online.de",
+      "is_valid_syntax": true,
+      "username": "thomas.pitone"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "554 IP=52.161.180.154 - Dialup/transient IP not allowed. Use a mailgateway or contact toda@rx.t-online.de if obsolete. (DIAL)",
+      "connect_error": "banner_554"
+    }
+  },
+  {
+    "input": "mohammed.hamidi@t-online.de",
+    "is_reachable": "unknown",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mx03.t-online.de",
+        "mx00.t-online.de",
+        "mx01.t-online.de",
+        "mx02.t-online.de"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": false,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "mohammed.hamidi@t-online.de",
+      "domain": "t-online.de",
+      "is_valid_syntax": true,
+      "username": "mohammed.hamidi"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "554 IP=52.161.180.154 - Dialup/transient IP not allowed. Use a mailgateway or contact toda@rx.t-online.de if obsolete. (DIAL)",
+      "connect_error": "banner_554"
+    }
+  },
+  {
+    "input": "dominikwielemborek@wp.pl",
+    "is_reachable": "safe",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mx.wp.pl",
+        "mx5.wp.pl"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": true,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "dominikwielemborek@wp.pl",
+      "domain": "wp.pl",
+      "is_valid_syntax": true,
+      "username": "dominikwielemborek"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "250 ok",
+      "rcpt_kind": "accepted",
+      "control_same_session": true,
+      "control_reply": "550 \"lpchki152wifomybn9kck@wp.pl\": Podane konto nie istnieje / No mailbox here by that name (#5.1.1)"
+    }
+  },
+  {
+    "input": "wolfgang-obeth@t-online.de",
+    "is_reachable": "unknown",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mx03.t-online.de",
+        "mx00.t-online.de",
+        "mx01.t-online.de",
+        "mx02.t-online.de"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": false,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "wolfgang-obeth@t-online.de",
+      "domain": "t-online.de",
+      "is_valid_syntax": true,
+      "username": "wolfgang-obeth"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "554 IP=52.161.180.154 - Dialup/transient IP not allowed. Use a mailgateway or contact toda@rx.t-online.de if obsolete. (DIAL)",
+      "connect_error": "banner_554"
+    }
+  },
+  {
+    "input": "marina.karmanov@t-online.de",
+    "is_reachable": "unknown",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mx03.t-online.de",
+        "mx00.t-online.de",
+        "mx01.t-online.de",
+        "mx02.t-online.de"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": false,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "marina.karmanov@t-online.de",
+      "domain": "t-online.de",
+      "is_valid_syntax": true,
+      "username": "marina.karmanov"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "554 IP=52.161.180.154 - Dialup/transient IP not allowed. Use a mailgateway or contact toda@rx.t-online.de if obsolete. (DIAL)",
+      "connect_error": "banner_554"
+    }
+  },
+  {
+    "input": "censoredvii@gmx.de",
+    "is_reachable": "unknown",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mx00.emig.gmx.net",
+        "mx01.emig.gmx.net"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": false,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "censoredvii@gmx.de",
+      "domain": "gmx.de",
+      "is_valid_syntax": true,
+      "username": "censoredvii"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "554 For explanation visit https://postmaster.gmx.net/en/case?c=r0602&i=ip&v=52.161.180.154&r=1N161a-1ySxc51eHq-016Z29",
+      "connect_error": "banner_554"
+    }
+  },
+  {
+    "input": "m-sutter@t-online.de",
+    "is_reachable": "unknown",
+    "misc": {
+      "is_disposable": false,
+      "is_role_account": false,
+      "is_b2c": true,
+      "did_you_mean": null
+    },
+    "mx": {
+      "accepts_mail": true,
+      "records": [
+        "mx03.t-online.de",
+        "mx00.t-online.de",
+        "mx01.t-online.de",
+        "mx02.t-online.de"
+      ]
+    },
+    "smtp": {
+      "can_connect_smtp": true,
+      "has_full_inbox": false,
+      "is_catch_all": false,
+      "is_deliverable": false,
+      "is_disabled": false
+    },
+    "syntax": {
+      "address": "m-sutter@t-online.de",
+      "domain": "t-online.de",
+      "is_valid_syntax": true,
+      "username": "m-sutter"
+    },
+    "debug": {
+      "backend_name": "leadpure-own-engine",
+      "engine_version": "1.9.0",
+      "rcpt_reply": "554 IP=52.161.180.154 - Dialup/transient IP not allowed. Use a mailgateway or contact toda@rx.t-online.de if obsolete. (DIAL)",
+      "connect_error": "banner_554"
+    }
+  }
+]
