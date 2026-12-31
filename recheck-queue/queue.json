@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T14:00:50.685Z",
+  "updatedAt": "2026-12-31T14:00:55.254Z",
   "items": [
     {
       "id": "lp_1798725450943_55d760::dylanmckenzie@hotmail.co.uk",
@@ -493,6 +493,296 @@
       "resolvedAt": null,
       "resolvedVerdict": null,
       "lastReason": "450 4.7.25 Client host rejected: cannot find your hostname, [172.179.4.97]",
+      "history": []
+    },
+    {
+      "id": "lp_1798725450943_55d760::dynahd92@hotmail.fr",
+      "email": "dynahd92@hotmail.fr",
+      "scanId": "lp_1798725450943_55d760",
+      "chunkIndex": 3,
+      "scans": [
+        {
+          "requestId": "lp_1798725450943_55d760",
+          "chunkIndex": 3
+        }
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "maxAttempts": 3,
+      "createdAt": "2026-12-31T14:00:55.254Z",
+      "updatedAt": "2026-12-31T14:00:55.254Z",
+      "scheduledFor": [
+        "2026-12-31T14:15:55.254Z",
+        "2026-12-31T20:00:55.254Z",
+        "2027-01-01T14:00:55.254Z"
+      ],
+      "nextAttemptAt": "2026-12-31T14:15:55.254Z",
+      "dispatchedAt": null,
+      "pendingBatchId": null,
+      "resolvedAt": null,
+      "resolvedVerdict": null,
+      "lastReason": "250 2.1.5 Recipient OK",
+      "history": []
+    },
+    {
+      "id": "lp_1798725450943_55d760::gerd.harms@ewetel.net",
+      "email": "gerd.harms@ewetel.net",
+      "scanId": "lp_1798725450943_55d760",
+      "chunkIndex": 3,
+      "scans": [
+        {
+          "requestId": "lp_1798725450943_55d760",
+          "chunkIndex": 3
+        }
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "maxAttempts": 3,
+      "createdAt": "2026-12-31T14:00:55.254Z",
+      "updatedAt": "2026-12-31T14:00:55.254Z",
+      "scheduledFor": [
+        "2026-12-31T14:08:55.254Z",
+        "2026-12-31T20:00:55.254Z",
+        "2027-01-01T14:00:55.254Z"
+      ],
+      "nextAttemptAt": "2026-12-31T14:08:55.254Z",
+      "dispatchedAt": null,
+      "pendingBatchId": null,
+      "resolvedAt": null,
+      "resolvedVerdict": null,
+      "lastReason": "450 4.7.25 Client host rejected: cannot find your hostname, [52.183.221.240]",
+      "history": []
+    },
+    {
+      "id": "lp_1798725450943_55d760::harald.bader@chello.at",
+      "email": "harald.bader@chello.at",
+      "scanId": "lp_1798725450943_55d760",
+      "chunkIndex": 3,
+      "scans": [
+        {
+          "requestId": "lp_1798725450943_55d760",
+          "chunkIndex": 3
+        }
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "maxAttempts": 3,
+      "createdAt": "2026-12-31T14:00:55.254Z",
+      "updatedAt": "2026-12-31T14:00:55.254Z",
+      "scheduledFor": [
+        "2026-12-31T14:08:55.254Z",
+        "2026-12-31T20:00:55.254Z",
+        "2027-01-01T14:00:55.254Z"
+      ],
+      "nextAttemptAt": "2026-12-31T14:08:55.254Z",
+      "dispatchedAt": null,
+      "pendingBatchId": null,
+      "resolvedAt": null,
+      "resolvedVerdict": null,
+      "lastReason": "421 ren-mail-pmxin-mg11.mx.mymagenta.at ren-mail-pmxin-mg11.mx.mymagenta.at MXIN108 Failure to determine Reverse DNS for your IP 52.183.221.240. Fix or retry later. ;id=jGhvx50c32XqF;sid=jGhvx50c32XqF",
+      "history": []
+    },
+    {
+      "id": "lp_1798725450943_55d760::jordyvangerner00@hotmail.com",
+      "email": "jordyvangerner00@hotmail.com",
+      "scanId": "lp_1798725450943_55d760",
+      "chunkIndex": 3,
+      "scans": [
+        {
+          "requestId": "lp_1798725450943_55d760",
+          "chunkIndex": 3
+        }
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "maxAttempts": 3,
+      "createdAt": "2026-12-31T14:00:55.254Z",
+      "updatedAt": "2026-12-31T14:00:55.254Z",
+      "scheduledFor": [
+        "2026-12-31T14:15:55.254Z",
+        "2026-12-31T20:00:55.254Z",
+        "2027-01-01T14:00:55.254Z"
+      ],
+      "nextAttemptAt": "2026-12-31T14:15:55.254Z",
+      "dispatchedAt": null,
+      "pendingBatchId": null,
+      "resolvedAt": null,
+      "resolvedVerdict": null,
+      "lastReason": "250 2.1.5 Recipient OK",
+      "history": []
+    },
+    {
+      "id": "lp_1798725450943_55d760::lisamitsching@yahoo.de",
+      "email": "lisamitsching@yahoo.de",
+      "scanId": "lp_1798725450943_55d760",
+      "chunkIndex": 3,
+      "scans": [
+        {
+          "requestId": "lp_1798725450943_55d760",
+          "chunkIndex": 3
+        }
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "maxAttempts": 3,
+      "createdAt": "2026-12-31T14:00:55.254Z",
+      "updatedAt": "2026-12-31T14:00:55.254Z",
+      "scheduledFor": [
+        "2026-12-31T14:15:55.254Z",
+        "2026-12-31T20:00:55.254Z",
+        "2027-01-01T14:00:55.254Z"
+      ],
+      "nextAttemptAt": "2026-12-31T14:15:55.254Z",
+      "dispatchedAt": null,
+      "pendingBatchId": null,
+      "resolvedAt": null,
+      "resolvedVerdict": null,
+      "lastReason": "mailfrom_550",
+      "history": []
+    },
+    {
+      "id": "lp_1798725450943_55d760::mari3891@hotmail.de",
+      "email": "mari3891@hotmail.de",
+      "scanId": "lp_1798725450943_55d760",
+      "chunkIndex": 3,
+      "scans": [
+        {
+          "requestId": "lp_1798725450943_55d760",
+          "chunkIndex": 3
+        }
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "maxAttempts": 3,
+      "createdAt": "2026-12-31T14:00:55.254Z",
+      "updatedAt": "2026-12-31T14:00:55.254Z",
+      "scheduledFor": [
+        "2026-12-31T14:15:55.254Z",
+        "2026-12-31T20:00:55.254Z",
+        "2027-01-01T14:00:55.254Z"
+      ],
+      "nextAttemptAt": "2026-12-31T14:15:55.254Z",
+      "dispatchedAt": null,
+      "pendingBatchId": null,
+      "resolvedAt": null,
+      "resolvedVerdict": null,
+      "lastReason": "250 2.1.5 Recipient OK",
+      "history": []
+    },
+    {
+      "id": "lp_1798725450943_55d760::n19715@hotmail.com",
+      "email": "n19715@hotmail.com",
+      "scanId": "lp_1798725450943_55d760",
+      "chunkIndex": 3,
+      "scans": [
+        {
+          "requestId": "lp_1798725450943_55d760",
+          "chunkIndex": 3
+        }
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "maxAttempts": 3,
+      "createdAt": "2026-12-31T14:00:55.254Z",
+      "updatedAt": "2026-12-31T14:00:55.254Z",
+      "scheduledFor": [
+        "2026-12-31T14:15:55.254Z",
+        "2026-12-31T20:00:55.254Z",
+        "2027-01-01T14:00:55.254Z"
+      ],
+      "nextAttemptAt": "2026-12-31T14:15:55.254Z",
+      "dispatchedAt": null,
+      "pendingBatchId": null,
+      "resolvedAt": null,
+      "resolvedVerdict": null,
+      "lastReason": "250 2.1.5 Recipient OK",
+      "history": []
+    },
+    {
+      "id": "lp_1798725450943_55d760::peter-tietmeyer@osnanet.de",
+      "email": "peter-tietmeyer@osnanet.de",
+      "scanId": "lp_1798725450943_55d760",
+      "chunkIndex": 3,
+      "scans": [
+        {
+          "requestId": "lp_1798725450943_55d760",
+          "chunkIndex": 3
+        }
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "maxAttempts": 3,
+      "createdAt": "2026-12-31T14:00:55.254Z",
+      "updatedAt": "2026-12-31T14:00:55.254Z",
+      "scheduledFor": [
+        "2026-12-31T14:08:55.254Z",
+        "2026-12-31T20:00:55.254Z",
+        "2027-01-01T14:00:55.254Z"
+      ],
+      "nextAttemptAt": "2026-12-31T14:08:55.254Z",
+      "dispatchedAt": null,
+      "pendingBatchId": null,
+      "resolvedAt": null,
+      "resolvedVerdict": null,
+      "lastReason": "450 4.7.25 Client host rejected: cannot find your hostname, [52.183.221.240]",
+      "history": []
+    },
+    {
+      "id": "lp_1798725450943_55d760::preyhu@chello.at",
+      "email": "preyhu@chello.at",
+      "scanId": "lp_1798725450943_55d760",
+      "chunkIndex": 3,
+      "scans": [
+        {
+          "requestId": "lp_1798725450943_55d760",
+          "chunkIndex": 3
+        }
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "maxAttempts": 3,
+      "createdAt": "2026-12-31T14:00:55.254Z",
+      "updatedAt": "2026-12-31T14:00:55.254Z",
+      "scheduledFor": [
+        "2026-12-31T14:08:55.254Z",
+        "2026-12-31T20:00:55.254Z",
+        "2027-01-01T14:00:55.254Z"
+      ],
+      "nextAttemptAt": "2026-12-31T14:08:55.254Z",
+      "dispatchedAt": null,
+      "pendingBatchId": null,
+      "resolvedAt": null,
+      "resolvedVerdict": null,
+      "lastReason": "421 ren-mail-pmxin-mg11.mx.mymagenta.at ren-mail-pmxin-mg11.mx.mymagenta.at MXIN108 Failure to determine Reverse DNS for your IP 52.183.221.240. Fix or retry later. ;id=jGi2x50dw2XqF;sid=jGi2x50dw2XqF",
+      "history": []
+    },
+    {
+      "id": "lp_1798725450943_55d760::renejanssen@live.com",
+      "email": "renejanssen@live.com",
+      "scanId": "lp_1798725450943_55d760",
+      "chunkIndex": 3,
+      "scans": [
+        {
+          "requestId": "lp_1798725450943_55d760",
+          "chunkIndex": 3
+        }
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "maxAttempts": 3,
+      "createdAt": "2026-12-31T14:00:55.254Z",
+      "updatedAt": "2026-12-31T14:00:55.254Z",
+      "scheduledFor": [
+        "2026-12-31T14:15:55.254Z",
+        "2026-12-31T20:00:55.254Z",
+        "2027-01-01T14:00:55.254Z"
+      ],
+      "nextAttemptAt": "2026-12-31T14:15:55.254Z",
+      "dispatchedAt": null,
+      "pendingBatchId": null,
+      "resolvedAt": null,
+      "resolvedVerdict": null,
+      "lastReason": "250 2.1.5 Recipient OK",
       "history": []
     }
   ]
