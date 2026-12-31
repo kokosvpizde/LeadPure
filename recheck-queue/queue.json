@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T13:58:07.020Z",
+  "updatedAt": "2026-12-31T14:00:50.685Z",
   "items": [
     {
       "id": "lp_1798725450943_55d760::dylanmckenzie@hotmail.co.uk",
@@ -377,6 +377,122 @@
       "resolvedAt": null,
       "resolvedVerdict": null,
       "lastReason": "250 2.1.5 Recipient OK",
+      "history": []
+    },
+    {
+      "id": "lp_1798725450943_55d760::schmidt_nadja82@yahoo.de",
+      "email": "schmidt_nadja82@yahoo.de",
+      "scanId": "lp_1798725450943_55d760",
+      "chunkIndex": 4,
+      "scans": [
+        {
+          "requestId": "lp_1798725450943_55d760",
+          "chunkIndex": 4
+        }
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "maxAttempts": 3,
+      "createdAt": "2026-12-31T14:00:50.685Z",
+      "updatedAt": "2026-12-31T14:00:50.685Z",
+      "scheduledFor": [
+        "2026-12-31T14:15:50.685Z",
+        "2026-12-31T20:00:50.685Z",
+        "2027-01-01T14:00:50.685Z"
+      ],
+      "nextAttemptAt": "2026-12-31T14:15:50.685Z",
+      "dispatchedAt": null,
+      "pendingBatchId": null,
+      "resolvedAt": null,
+      "resolvedVerdict": null,
+      "lastReason": "mailfrom_550",
+      "history": []
+    },
+    {
+      "id": "lp_1798725450943_55d760::sf.abdulkarim@hotmail.com",
+      "email": "sf.abdulkarim@hotmail.com",
+      "scanId": "lp_1798725450943_55d760",
+      "chunkIndex": 4,
+      "scans": [
+        {
+          "requestId": "lp_1798725450943_55d760",
+          "chunkIndex": 4
+        }
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "maxAttempts": 3,
+      "createdAt": "2026-12-31T14:00:50.685Z",
+      "updatedAt": "2026-12-31T14:00:50.685Z",
+      "scheduledFor": [
+        "2026-12-31T14:10:50.685Z",
+        "2026-12-31T20:00:50.685Z",
+        "2027-01-01T14:00:50.685Z"
+      ],
+      "nextAttemptAt": "2026-12-31T14:10:50.685Z",
+      "dispatchedAt": null,
+      "pendingBatchId": null,
+      "resolvedAt": null,
+      "resolvedVerdict": null,
+      "lastReason": "mailfrom_550",
+      "history": []
+    },
+    {
+      "id": "lp_1798725450943_55d760::sugi@sunrise.ch",
+      "email": "sugi@sunrise.ch",
+      "scanId": "lp_1798725450943_55d760",
+      "chunkIndex": 4,
+      "scans": [
+        {
+          "requestId": "lp_1798725450943_55d760",
+          "chunkIndex": 4
+        }
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "maxAttempts": 3,
+      "createdAt": "2026-12-31T14:00:50.685Z",
+      "updatedAt": "2026-12-31T14:00:50.685Z",
+      "scheduledFor": [
+        "2026-12-31T14:08:50.685Z",
+        "2026-12-31T20:00:50.685Z",
+        "2027-01-01T14:00:50.685Z"
+      ],
+      "nextAttemptAt": "2026-12-31T14:08:50.685Z",
+      "dispatchedAt": null,
+      "pendingBatchId": null,
+      "resolvedAt": null,
+      "resolvedVerdict": null,
+      "lastReason": "421 mx1-prd-nl2-sun.edge.unified.services MXIN108 Failure to determine Reverse DNS for your IP 172.179.4.97. Fix or retry later. ;id=jGhtxXyqXk6Xa;sid=jGhtxXyqXk6Xa;mta=mx1-prd-nl2-sun;d=20261231;t=15",
+      "history": []
+    },
+    {
+      "id": "lp_1798725450943_55d760::voigt-brockel@ewe.net",
+      "email": "voigt-brockel@ewe.net",
+      "scanId": "lp_1798725450943_55d760",
+      "chunkIndex": 4,
+      "scans": [
+        {
+          "requestId": "lp_1798725450943_55d760",
+          "chunkIndex": 4
+        }
+      ],
+      "status": "pending",
+      "attempts": 0,
+      "maxAttempts": 3,
+      "createdAt": "2026-12-31T14:00:50.685Z",
+      "updatedAt": "2026-12-31T14:00:50.685Z",
+      "scheduledFor": [
+        "2026-12-31T14:08:50.685Z",
+        "2026-12-31T20:00:50.685Z",
+        "2027-01-01T14:00:50.685Z"
+      ],
+      "nextAttemptAt": "2026-12-31T14:08:50.685Z",
+      "dispatchedAt": null,
+      "pendingBatchId": null,
+      "resolvedAt": null,
+      "resolvedVerdict": null,
+      "lastReason": "450 4.7.25 Client host rejected: cannot find your hostname, [172.179.4.97]",
       "history": []
     }
   ]
